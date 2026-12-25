@@ -81,7 +81,10 @@ const core = rows.filter((w) => w.type === "Từ mới"),
     ...rows.filter((w) => w.type === "Ảnh"),
     ...rows.filter((w) => w.type === "Mở rộng"),
   ]);
-const words = (n) => rows.filter((w) => w.unit === n);
+const words = (n) =>
+  rows
+    .filter((w) => w.unit === n)
+    .sort((a, b) => Number(b.type === "Ảnh") - Number(a.type === "Ảnh"));
 const nav = [
   ["home", "Hôm nay", Sun],
   ["library", "Thư viện", Library],
@@ -317,7 +320,9 @@ function Han({ w, text }) {
 }
 function Lesson({ n }) {
   const { go, book } = useApp(),
-    list = notes[n] ? core.filter((w) => w.unit === n) : words(n),
+    list = notes[n]
+      ? core.filter((w) => w.unit === n)
+      : words(n).filter((w) => w.type !== "Bổ sung"),
     count = list.filter((w) => book.cards[key(w)]).length;
   return (
     <button className="lesson" onClick={() => go("topic", n)}>
@@ -578,12 +583,12 @@ function Topic() {
       </h1>
       {info && (
         <section className="tip">
-          <b>Mẹo nhớ mặt chữ</b>
+          <b>Mẹo nhớ mặt chữ · Bổ sung</b>
           <p>
             <Han text={info[3]} />
           </p>
           <details>
-            <summary>Ngữ pháp và phát âm</summary>
+            <summary>Ngữ pháp và phát âm · Bổ sung</summary>
             <p>
               <Han text={info[1]} />
             </p>
@@ -593,11 +598,11 @@ function Topic() {
           </details>
         </section>
       )}
-      {n === 118 && (
-        <p className="tip">
-          Đọc phần trăm bằng 百分之 rồi thêm số. Khi mua đồ, dùng 件 cho áo và
-          条 cho quần.
-        </p>
+      {n >= 100 && (
+        <div className="tip">
+          Chữ Hán và pinyin theo ảnh của laoshi. Nghĩa tiếng Việt dùng để tham
+          khảo. {n === 102 && <p>LAO3 SHI1 · CHI4 SHI4</p>}
+        </div>
       )}
       {originals && (
         <details className="source">
@@ -611,12 +616,16 @@ function Topic() {
                   </a>
                   {n >= 100 && <img src={"/originals/" + i} alt={file} />}
                   <details>
-                    <summary>Bản chép tự động · có thể có lỗi</summary>
+                    <summary>
+                      {n >= 100
+                        ? "Chữ và pinyin từ ảnh"
+                        : "Nội dung trích từ tài liệu"}
+                    </summary>
                     {originals.raw
                       .filter((x) => x[0] === i)
                       .map((x, j) => (
                         <p key={j}>
-                          <Listen w={{ zh: x[2] }} />
+                          {/[一-鿿]/.test(x[2]) && <Listen w={{ zh: x[2] }} />}
                           <Han text={x[2]} />
                         </p>
                       ))}

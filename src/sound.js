@@ -18,6 +18,7 @@ export function speak(text, pin, { rate, voice }, report) {
   const word = text.replace(/[^一-鿿0-9]/g, ""),
     e = encodeURIComponent(word);
   if (!word) return;
+  if (word === "你") pin = "ni3";
   const sources = {
     Baidu:
       "https://fanyi.baidu.com/gettts?lan=zh&text=" + e + "&spd=5&source=web",
@@ -33,7 +34,10 @@ export function speak(text, pin, { rate, voice }, report) {
       : voice === "youdao"
         ? ["Youdao", "Baidu"]
         : ["Baidu", "Youdao"];
-  if (word.length === 1 && pin && voice !== "browser") list.push("Pinyin");
+  // The Youdao clip for standalone 你 contains extra speech.
+  if (word === "你" && voice !== "browser")
+    list.splice(0, list.length, "Pinyin", "Baidu");
+  else if (word.length === 1 && pin && voice !== "browser") list.push("Pinyin");
   list.push("Trình duyệt");
   function next() {
     if (ticket !== token) return;
@@ -45,7 +49,12 @@ export function speak(text, pin, { rate, voice }, report) {
     const fail = () => {
       if (!current || ticket !== token) return;
       current = false;
-      if (audio) audio.pause();
+      if (audio) {
+        audio.pause();
+        audio.removeAttribute("src");
+        audio.load();
+        audio = null;
+      }
       next();
     };
     const start = () => {

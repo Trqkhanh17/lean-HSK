@@ -14,9 +14,11 @@ const { rows } = JSON.parse(readFileSync("src/course.json"));
 const core = rows.filter((w) => w.type === "Từ mới");
 test("đủ bộ thẻ và mã giữ nguyên thứ tự", () => {
   assert.equal(core.length, 130);
-  assert.equal(rows.filter((w) => w.unit === 118).length, 37);
-  assert.equal(rows.length, 1289);
-  rows.forEach((r, i) => assert.ok(r.id === i && r.zh && r.py && r.vi));
+  assert.equal(rows.filter((w) => w.unit === 118).length, 38);
+  assert.equal(rows.length, 1296);
+  rows.forEach((r, i) =>
+    assert.ok(r.id === i && r.zh && (r.py || r.type === "Ảnh") && r.vi),
+  );
 });
 test("ưu tiên ôn thẻ sai và không tăng bậc khi ôn sớm", () => {
   let b = { ...initial, round: session(initial, core.slice(0, 2), "Bài 1") };
@@ -46,4 +48,50 @@ test("chuyển lượt học dở, dấu sao và thẻ trùng", () => {
   assert.deepEqual(restore(JSON.parse(JSON.stringify(next)), rows), next);
   assert.equal(unique([core[0], core[0]]).length, 1);
   assert.throws(() => restore({}, rows));
+});
+
+test("giữ cách ghi của laoshi trên thẻ học", () => {
+  for (const [n, zh, py] of [
+    [11, "钉贴", "dīng tiē"],
+    [19, "一件牛仔裤", "Yī jiàn niúzǎikù"],
+    [19, "豆浆奶", "Dòujiāng nǎi"],
+    [19, "因为让我很有维他命", "Yīnwèi ràng wǒ hěn yǒu wéitāmìng"],
+    [16, "点号", "dian3 hao4"],
+  ]) {
+    assert.equal(
+      rows.find((w) => w.unit === 99 + n && w.type === "Ảnh" && w.zh === zh)
+        ?.py,
+      py,
+    );
+  }
+  assert.ok(
+    rows.some(
+      (w) => w.type === "Hội thoại" && w.zh === "桌子上有一个电脑和一本书。",
+    ),
+  );
+});
+test("âm riêng của 你 phát đúng một tệp và không dùng bản Youdao bị dư tiếng", async () => {
+  const { speak, stop } = await import("./src/sound.js");
+  const calls = [];
+  globalThis.window = {};
+  globalThis.Audio = class {
+    play() {
+      calls.push(this.src);
+      return Promise.resolve();
+    }
+    pause() {}
+    removeAttribute() {}
+    load() {}
+  };
+  try {
+    speak("你", null, { voice: "baidu", rate: 1 }, () => {});
+    assert.equal(calls.length, 1);
+    assert.match(calls[0], /\/ni3\.mp3$/);
+    speak("你好", "ni3", { voice: "baidu", rate: 1 }, () => {});
+    assert.match(decodeURIComponent(calls[1]), /baidu.*text=你好/);
+  } finally {
+    stop();
+    delete globalThis.window;
+    delete globalThis.Audio;
+  }
 });
