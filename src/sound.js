@@ -45,7 +45,9 @@ export function speak(text, pin, { rate, voice }, report, type) {
   const local = recordingFor(text, pin);
   const sources = {
     "Xiaoxiao MP3": clips[text] ? "./audio/xiaoxiao/" + clips[text] : null,
-    "Bản thu sẵn": local ? "./audio/" + local + ".mp3" : null,
+    "Bản thu sẵn": local
+      ? "./audio/" + local + ".mp3" + (local === "ba5" ? "?v=tan" : "")
+      : null,
     Baidu:
       "https://fanyi.baidu.com/gettts?lan=zh&text=" + e + "&spd=5&source=web",
     Youdao: "https://dict.youdao.com/dictvoice?audio=" + e + "&le=zh",

@@ -42,7 +42,7 @@ Xem [nguồn và giấy phép](public/audio/CREDITS.txt) và [danh sách từng 
 
 - pinyin.zip từ nhánh master của davinfifield/mp3-chinese-pinyin-sound
 - mandarin.zip từ Creative Commons Mandarin Audio Pack 1.0.0, Trevor L. Davis
-- chen/ gồm các MP3 ba5, o1, sang3, xiu1, zhai4 từ hugolpz/audio-cmn, thư mục 64k/syllabs, đã bỏ tiền tố cmn-
+- chen/ gồm các MP3 o1, sang3, xiu1, zhai4 từ hugolpz/audio-cmn, thư mục 64k/syllabs, đã bỏ tiền tố cmn-
 
 ~~~sh
 python scripts/prepare_audio.py

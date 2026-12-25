@@ -66,7 +66,10 @@ chars = set(re.findall("[一-鿿]", "".join(targets)))
 need = {pins[c] for c in chars if c in pins} | {p for w in data["rows"] for p in w["pins"] if p}
 need.update(["jiao4","hang2","chang2","zhao2","huan2","yao1","de2","yue4","wei4","wei2"])
 for pin in sorted(need):
-    if pin in base:
+    if pin == "ba5":
+        # Audio-CMN's cmn-ba5.mp3 contains unrelated French conversation.
+        take(pin, ("ba5", "audio/shtooka_caen_tan/ba5_吧.flac"))
+    elif pin in base:
         store(pin, pinyin.read(base[pin]), ["pinyin",pin+".mp3"])
     elif (cache / "chen" / (pin+".mp3")).is_file():
         store(pin, (cache / "chen" / (pin+".mp3")).read_bytes(), ["chen","cmn-"+pin+".mp3"])

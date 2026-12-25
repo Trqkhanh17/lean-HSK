@@ -89,6 +89,11 @@ test("âm riêng của 你 phát đúng một tệp và không dùng bản Youda
     assert.match(calls[0], /\/ni3\.mp3$/);
     speak("你好", "ni3", { voice: "baidu", rate: 1 }, () => {});
     assert.match(calls[1], /audio\/w-\d+\.mp3$/);
+    speak("吧", "", initial, () => {});
+    assert.equal(calls[2], "./audio/ba5.mp3?v=tan");
+    const sources = JSON.parse(readFileSync("public/audio/sources.json"));
+    assert.deepEqual(sources.ba5, ["tan", "ba5_吧.flac"]);
+    assert.ok(readFileSync("public/audio/ba5.mp3").length < 20000);
   } finally {
     stop();
     delete globalThis.window;
