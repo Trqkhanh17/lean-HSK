@@ -53,13 +53,13 @@ export function shuffle(a) {
   }
   return a;
 }
-export function session(b, words, title) {
+export function session(b, words, title, canListen = () => true) {
   const ids = unique(words).map((w) => w.id),
     fresh = words.filter((w) => !b.cards[key(w)]).map((w) => w.id);
   const queue = [
     ...ids.filter((i) => !fresh.includes(i)).map((i) => [i, "review"]),
     ...fresh.map((i) => [i, "learn"]),
-    ...shuffle(ids).map((i) => [i, "listen"]),
+    ...shuffle(unique(words).filter(canListen)).map((w) => [w.id, "listen"]),
     ...shuffle(fresh).map((i) => [i, "recall"]),
   ];
   return { ids, title, queue, done: 0, miss: [] };
@@ -140,7 +140,7 @@ export function restore(data, rows) {
     round: r || null,
     activity: data.activity || {},
     rate: [0.7, 0.85, 1].includes(data.rate) ? data.rate : 1,
-    voice: ["baidu", "youdao", "browser"].includes(data.voice)
+    voice: ["baidu", "youdao", "browser", "local"].includes(data.voice)
       ? data.voice
       : "baidu",
   };

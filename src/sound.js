@@ -1,3 +1,13 @@
+import recordings from "./recordings.json" with { type: "json" };
+const pins = new Set(recordings.syllables);
+export function recordingFor(text, pin) {
+  const word = text.replace(/[^一-鿿0-9]/g, "");
+  if (word.length === 1) {
+    if (word === "你") return "ni3";
+    return pins.has(pin) ? pin : recordings.chars[word];
+  }
+  return recordings.words[word];
+}
 let token = 0,
   audio,
   timer;
@@ -19,7 +29,9 @@ export function speak(text, pin, { rate, voice }, report) {
     e = encodeURIComponent(word);
   if (!word) return;
   if (word === "你") pin = "ni3";
+  const local = recordingFor(text, pin);
   const sources = {
+    "Bản thu sẵn": local ? "./audio/" + local + ".mp3" : null,
     Baidu:
       "https://fanyi.baidu.com/gettts?lan=zh&text=" + e + "&spd=5&source=web",
     Youdao: "https://dict.youdao.com/dictvoice?audio=" + e + "&le=zh",
@@ -39,12 +51,20 @@ export function speak(text, pin, { rate, voice }, report) {
     list.splice(0, list.length, "Pinyin", "Baidu");
   else if (word.length === 1 && pin && voice !== "browser") list.push("Pinyin");
   list.push("Trình duyệt");
+  if (local && voice !== "browser") list.unshift("Bản thu sẵn");
+  if (voice === "local")
+    list.splice(0, list.length, ...(local ? ["Bản thu sẵn"] : []));
+
   function next() {
     if (ticket !== token) return;
     clearTimeout(timer);
     const name = list.shift();
     if (!name)
-      return report("Không phát được. Hãy kiểm tra mạng hoặc giọng zh-CN.");
+      return report(
+        voice === "local"
+          ? "Chưa có bản thu riêng. Bấm từng chữ để nghe."
+          : "Không phát được. Hãy kiểm tra mạng hoặc giọng zh-CN.",
+      );
     let current = true;
     const fail = () => {
       if (!current || ticket !== token) return;
@@ -77,8 +97,9 @@ export function speak(text, pin, { rate, voice }, report) {
       a.onplaying = start;
       a.onended = end;
       a.onerror = fail;
-      a.playbackRate = rate;
       a.src = sources[name];
+      a.defaultPlaybackRate = rate;
+      a.playbackRate = rate;
       a.play().catch(fail);
     } else {
       const synth = window.speechSynthesis;

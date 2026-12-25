@@ -33,3 +33,17 @@ npm run preview
 ```
 
 Bản tĩnh nằm trong dist. Khi thay đổi dữ liệu, giữ nguyên mã thẻ để tránh ảnh hưởng đến dấu trang và lịch ôn.
+
+## Kho phát âm có sẵn
+
+834 MP3 dưới public/audio được đóng gói cùng ứng dụng. Mỗi chữ có thể dùng chung một âm với chữ khác cùng cách đọc. Chế độ mặc định ưu tiên bản thu, sau đó thử Baidu, Youdao và nguồn dự phòng. Chế độ **Chỉ bản thu sẵn** không gọi dịch vụ giọng nói, bỏ qua phần trắc nghiệm nghe với thẻ thiếu bản thu nguyên dòng khi tạo lượt mới. Âm của các chữ đứng riêng có thể khác khi ghép thành từ.
+
+Xem [nguồn và giấy phép](public/audio/CREDITS.txt) và [danh sách từng tệp](public/audio/sources.json). Không cần tải lại khi cài app. Để tái tạo, dùng Python với numpy và soundfile >= 0.13, chạy lệnh dưới đây sau khi chuẩn bị kho đệm trong .local.
+
+- pinyin.zip từ nhánh master của davinfifield/mp3-chinese-pinyin-sound
+- mandarin.zip từ Creative Commons Mandarin Audio Pack 1.0.0, Trevor L. Davis
+- chen/ gồm các MP3 ba5, o1, sang3, xiu1, zhai4 từ hugolpz/audio-cmn, thư mục 64k/syllabs, đã bỏ tiền tố cmn-
+
+~~~sh
+python scripts/prepare_audio.py
+~~~

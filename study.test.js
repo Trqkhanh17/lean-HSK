@@ -88,10 +88,21 @@ test("âm riêng của 你 phát đúng một tệp và không dùng bản Youda
     assert.equal(calls.length, 1);
     assert.match(calls[0], /\/ni3\.mp3$/);
     speak("你好", "ni3", { voice: "baidu", rate: 1 }, () => {});
-    assert.match(decodeURIComponent(calls[1]), /baidu.*text=你好/);
+    assert.match(calls[1], /audio\/w-\d+\.mp3$/);
   } finally {
     stop();
     delete globalThis.window;
     delete globalThis.Audio;
   }
+});
+
+test("từng chữ có tệp thật, không ghép từ khi thiếu câu", async () => {
+  const { recordingFor } = await import("./src/sound.js");
+  const files = JSON.parse(readFileSync("public/audio/sources.json"));
+  const chars = new Set(rows.flatMap((w) => w.zh.match(/[一-鿿]/g) || []));
+  for (const c of chars) assert.ok(files[recordingFor(c)], c);
+  for (const f of Object.keys(files))
+    assert.ok(readFileSync("public/audio/" + f + ".mp3").length > 400);
+  assert.ok(recordingFor("你叫什么名字？"));
+  assert.equal(recordingFor("例句不存在。"), undefined);
 });

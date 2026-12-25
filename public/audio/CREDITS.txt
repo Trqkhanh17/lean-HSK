@@ -1,0 +1,30 @@
+Hanzi — Mandarin pronunciation recordings
+
+Each MP3 is licensed separately as indicated by its entry in sources.json.
+The first value is the source code below. The second identifies the original
+filename. Only the linked recordings, not the application, use those terms.
+Processing: selected for the lesson, converted to mono MP3, shortened silence
+and adjusted level. The syllable me5 was excerpted from 什么 (Yue Tan).
+Original authors retain their copyrights. No endorsement is implied.
+
+pinyin — Davin Fifield, mp3-chinese-pinyin-sound, public domain (Unlicense)
+https://github.com/davinfifield/mp3-chinese-pinyin-sound
+https://unlicense.org/
+
+chen — Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Hugo Pierre Lopez.
+https://github.com/hugolpz/audio-cmn/
+https://creativecommons.org/licenses/by-sa/4.0/
+Adapted recordings remain under CC BY-SA 4.0.
+
+tan — Base Audio Libre De Mots Chinois (Shtooka Caen Tan)
+Copyright 2009 Yue Tan. CC BY-SA 3.0 US (including the adapted recordings).
+https://creativecommons.org/licenses/by-sa/3.0/us/
+
+cong — Collection audio libre de mots mandarins: Paquet «Congcong, vocabulaire»
+Copyright 2010 Association Shtooka. CC BY 3.0 US.
+https://creativecommons.org/licenses/by/3.0/us/
+
+Source of Shtooka recordings: Creative Commons Mandarin Audio Pack,
+Trevor L. Davis, version 1.0.0 (2017-07-03).
+https://github.com/trevorld/mandarin_audio_utilities/blob/master/cc_README.rst
+https://github.com/trevorld/mandarin_audio_utilities

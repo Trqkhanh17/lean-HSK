@@ -47,7 +47,7 @@ import {
   norm,
   restore,
 } from "./study";
-import { speak, stop } from "./sound";
+import { speak, stop, recordingFor } from "./sound";
 import Landscape from "./Landscape";
 
 const { rows, notes, images, sounds } = data;
@@ -66,6 +66,7 @@ if (import.meta.env.DEV) {
     }
   } catch {}
 }
+const recorded = rows.filter((w) => recordingFor(w.zh, w.pins[0])).length;
 const units = Object.keys(notes).map(Number),
   pics = images.map((_, i) => 100 + i);
 const title = (n) => notes[n]?.[0] ?? images[n - 100] ?? "Quốc gia và tiền tệ";
@@ -159,7 +160,12 @@ function App() {
     if (list?.length)
       set({
         ...book,
-        round: session(book, unique(list).slice(0, book.size), name),
+        round: session(
+          book,
+          unique(list).slice(0, book.size),
+          name,
+          (w) => book.voice !== "local" || !!recordingFor(w.zh, w.pins[0]),
+        ),
       });
     if (book.round || list?.length) go("session");
   }
@@ -293,6 +299,11 @@ function Listen({ w, text }) {
   return (
     <button
       aria-label="Nghe phát âm"
+      title={
+        recordingFor(w.zh, w.pins?.[0])
+          ? "Có bản thu sẵn"
+          : "Chưa có bản thu nguyên câu"
+      }
       className={text ? "listen" : "icon listen"}
       onClick={() => play(w.zh, w.pins?.[0])}
     >
@@ -728,7 +739,8 @@ function Cards({ items, name }) {
           <section key={w.id} className="panel padded">
             <div className="heading">
               <small>
-                {label(w.unit)} · {w.type}{" "}
+                {label(w.unit)} · {w.type}
+                {recordingFor(w.zh, w.pins[0]) ? " · Thu sẵn" : ""}{" "}
                 {w.source.includes("slide") &&
                   " · " + w.source.split(" · ").slice(1).join(" · ")}
               </small>
@@ -780,7 +792,11 @@ function Practice() {
       )
       .sort((a, b) => Number(b.unit === w.unit) - Number(a.unit === w.unit))[0];
   useEffect(() => {
-    if (learn || listen) play(w.zh, w.pins[0]);
+    if (
+      (learn || listen) &&
+      (book.voice !== "local" || recordingFor(w.zh, w.pins[0]))
+    )
+      play(w.zh, w.pins[0]);
     return silence;
   }, []);
   function next(ok) {
@@ -1004,8 +1020,9 @@ function Preferences() {
           voice: [
             "Nguồn phát âm",
             [
-              ["baidu", "Baidu → Youdao"],
-              ["youdao", "Youdao → Baidu"],
+              ["baidu", "Bản thu → Baidu → Youdao"],
+              ["youdao", "Bản thu → Youdao → Baidu"],
+              ["local", "Chỉ bản thu sẵn"],
               ["browser", "Giọng trình duyệt"],
             ],
           ],
@@ -1043,10 +1060,26 @@ function Preferences() {
           <Volume2 /> Nghe thử 你叫什么名字？
         </button>
         <p>
-          Bấm từng chữ để nghe riêng hoặc bấm loa để nghe cả câu. Khi phát, dịch
-          vụ trực tuyến nhận nội dung được đọc. Nếu cả hai nguồn đều lỗi, ứng
-          dụng thử âm tiết Pinyin hoặc giọng tiếng Trung của trình duyệt.
+          Có bản thu cho {recorded} / {rows.length} thẻ khi nghe cả dòng. Bấm
+          từng chữ Hán để nghe riêng. Khi thiếu bản thu, chế độ mặc định gửi nội
+          dung cần đọc tới dịch vụ phát âm trực tuyến. Chọn “Chỉ bản thu sẵn” để
+          tắt dự phòng.
         </p>
+        <details>
+          <summary>Nguồn bản thu và giấy phép</summary>
+          <p>
+            Shtooka · Yue Tan (CC BY-SA 3.0 US), Association Shtooka (CC BY 3.0
+            US), bộ sưu tập của Trevor L. Davis.
+          </p>
+          <p>
+            <a href="https://github.com/hugolpz/audio-cmn/">Audio-CMN</a> (CC
+            BY-SA 4.0, 2015), Chen Wang, Hugo Pierre Lopez. Các âm tiết khác từ
+            kho pinyin của Davin Fifield.
+          </p>
+          <a href="./audio/CREDITS.txt" target="_blank" rel="noreferrer">
+            Chi tiết nguồn và thay đổi
+          </a>
+        </details>
         <h2>Tiến độ cá nhân</h2>
         <p>
           Dữ liệu lưu trên trình duyệt hiện tại. Để chuyển từ HTML, mở tệp cũ

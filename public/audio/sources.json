@@ -1,0 +1,3338 @@
+{
+ "a1": [
+  "pinyin",
+  "a1.mp3"
+ ],
+ "ai4": [
+  "pinyin",
+  "ai4.mp3"
+ ],
+ "ang2": [
+  "pinyin",
+  "ang2.mp3"
+ ],
+ "ao4": [
+  "pinyin",
+  "ao4.mp3"
+ ],
+ "ba1": [
+  "pinyin",
+  "ba1.mp3"
+ ],
+ "ba4": [
+  "pinyin",
+  "ba4.mp3"
+ ],
+ "ba5": [
+  "chen",
+  "cmn-ba5.mp3"
+ ],
+ "bai2": [
+  "pinyin",
+  "bai2.mp3"
+ ],
+ "bai3": [
+  "pinyin",
+  "bai3.mp3"
+ ],
+ "ban1": [
+  "pinyin",
+  "ban1.mp3"
+ ],
+ "ban3": [
+  "pinyin",
+  "ban3.mp3"
+ ],
+ "ban4": [
+  "pinyin",
+  "ban4.mp3"
+ ],
+ "bang1": [
+  "pinyin",
+  "bang1.mp3"
+ ],
+ "bang4": [
+  "pinyin",
+  "bang4.mp3"
+ ],
+ "bao1": [
+  "pinyin",
+  "bao1.mp3"
+ ],
+ "bao3": [
+  "pinyin",
+  "bao3.mp3"
+ ],
+ "bao4": [
+  "pinyin",
+  "bao4.mp3"
+ ],
+ "bei1": [
+  "pinyin",
+  "bei1.mp3"
+ ],
+ "bei3": [
+  "pinyin",
+  "bei3.mp3"
+ ],
+ "bei4": [
+  "pinyin",
+  "bei4.mp3"
+ ],
+ "ben3": [
+  "pinyin",
+  "ben3.mp3"
+ ],
+ "bi3": [
+  "pinyin",
+  "bi3.mp3"
+ ],
+ "bi4": [
+  "pinyin",
+  "bi4.mp3"
+ ],
+ "bian1": [
+  "pinyin",
+  "bian1.mp3"
+ ],
+ "bian4": [
+  "pinyin",
+  "bian4.mp3"
+ ],
+ "biao3": [
+  "pinyin",
+  "biao3.mp3"
+ ],
+ "bie2": [
+  "pinyin",
+  "bie2.mp3"
+ ],
+ "bin1": [
+  "pinyin",
+  "bin1.mp3"
+ ],
+ "bing1": [
+  "pinyin",
+  "bing1.mp3"
+ ],
+ "bing4": [
+  "pinyin",
+  "bing4.mp3"
+ ],
+ "bo1": [
+  "pinyin",
+  "bo1.mp3"
+ ],
+ "bo2": [
+  "pinyin",
+  "bo2.mp3"
+ ],
+ "bu2": [
+  "pinyin",
+  "bu2.mp3"
+ ],
+ "bu3": [
+  "pinyin",
+  "bu3.mp3"
+ ],
+ "bu4": [
+  "pinyin",
+  "bu4.mp3"
+ ],
+ "cai2": [
+  "pinyin",
+  "cai2.mp3"
+ ],
+ "cai4": [
+  "pinyin",
+  "cai4.mp3"
+ ],
+ "can1": [
+  "pinyin",
+  "can1.mp3"
+ ],
+ "can2": [
+  "pinyin",
+  "can2.mp3"
+ ],
+ "cao1": [
+  "pinyin",
+  "cao1.mp3"
+ ],
+ "cao3": [
+  "pinyin",
+  "cao3.mp3"
+ ],
+ "ceng2": [
+  "pinyin",
+  "ceng2.mp3"
+ ],
+ "cha2": [
+  "pinyin",
+  "cha2.mp3"
+ ],
+ "cha4": [
+  "pinyin",
+  "cha4.mp3"
+ ],
+ "chang2": [
+  "pinyin",
+  "chang2.mp3"
+ ],
+ "chang3": [
+  "pinyin",
+  "chang3.mp3"
+ ],
+ "chang4": [
+  "pinyin",
+  "chang4.mp3"
+ ],
+ "che1": [
+  "pinyin",
+  "che1.mp3"
+ ],
+ "chen2": [
+  "pinyin",
+  "chen2.mp3"
+ ],
+ "cheng2": [
+  "pinyin",
+  "cheng2.mp3"
+ ],
+ "chi1": [
+  "pinyin",
+  "chi1.mp3"
+ ],
+ "chi2": [
+  "pinyin",
+  "chi2.mp3"
+ ],
+ "chong1": [
+  "pinyin",
+  "chong1.mp3"
+ ],
+ "chu1": [
+  "pinyin",
+  "chu1.mp3"
+ ],
+ "chu2": [
+  "pinyin",
+  "chu2.mp3"
+ ],
+ "chuan2": [
+  "pinyin",
+  "chuan2.mp3"
+ ],
+ "chuang2": [
+  "pinyin",
+  "chuang2.mp3"
+ ],
+ "chun1": [
+  "pinyin",
+  "chun1.mp3"
+ ],
+ "ci2": [
+  "pinyin",
+  "ci2.mp3"
+ ],
+ "ci4": [
+  "pinyin",
+  "ci4.mp3"
+ ],
+ "cong1": [
+  "pinyin",
+  "cong1.mp3"
+ ],
+ "cong2": [
+  "pinyin",
+  "cong2.mp3"
+ ],
+ "da2": [
+  "pinyin",
+  "da2.mp3"
+ ],
+ "da3": [
+  "pinyin",
+  "da3.mp3"
+ ],
+ "da4": [
+  "pinyin",
+  "da4.mp3"
+ ],
+ "dai4": [
+  "pinyin",
+  "dai4.mp3"
+ ],
+ "dan1": [
+  "pinyin",
+  "dan1.mp3"
+ ],
+ "dan4": [
+  "pinyin",
+  "dan4.mp3"
+ ],
+ "dao4": [
+  "pinyin",
+  "dao4.mp3"
+ ],
+ "de2": [
+  "pinyin",
+  "de2.mp3"
+ ],
+ "de5": [
+  "pinyin",
+  "de5.mp3"
+ ],
+ "deng1": [
+  "pinyin",
+  "deng1.mp3"
+ ],
+ "deng3": [
+  "pinyin",
+  "deng3.mp3"
+ ],
+ "deng4": [
+  "pinyin",
+  "deng4.mp3"
+ ],
+ "di4": [
+  "pinyin",
+  "di4.mp3"
+ ],
+ "dian3": [
+  "pinyin",
+  "dian3.mp3"
+ ],
+ "dian4": [
+  "pinyin",
+  "dian4.mp3"
+ ],
+ "diao4": [
+  "pinyin",
+  "diao4.mp3"
+ ],
+ "ding1": [
+  "pinyin",
+  "ding1.mp3"
+ ],
+ "dong1": [
+  "pinyin",
+  "dong1.mp3"
+ ],
+ "dong4": [
+  "pinyin",
+  "dong4.mp3"
+ ],
+ "dou1": [
+  "pinyin",
+  "dou1.mp3"
+ ],
+ "dou4": [
+  "pinyin",
+  "dou4.mp3"
+ ],
+ "du2": [
+  "pinyin",
+  "du2.mp3"
+ ],
+ "du3": [
+  "pinyin",
+  "du3.mp3"
+ ],
+ "du4": [
+  "pinyin",
+  "du4.mp3"
+ ],
+ "duan4": [
+  "pinyin",
+  "duan4.mp3"
+ ],
+ "dui4": [
+  "pinyin",
+  "dui4.mp3"
+ ],
+ "dun1": [
+  "pinyin",
+  "dun1.mp3"
+ ],
+ "dun4": [
+  "pinyin",
+  "dun4.mp3"
+ ],
+ "duo1": [
+  "pinyin",
+  "duo1.mp3"
+ ],
+ "duo3": [
+  "pinyin",
+  "duo3.mp3"
+ ],
+ "e4": [
+  "pinyin",
+  "e4.mp3"
+ ],
+ "er2": [
+  "pinyin",
+  "er2.mp3"
+ ],
+ "er3": [
+  "pinyin",
+  "er3.mp3"
+ ],
+ "er4": [
+  "pinyin",
+  "er4.mp3"
+ ],
+ "fa1": [
+  "pinyin",
+  "fa1.mp3"
+ ],
+ "fa3": [
+  "pinyin",
+  "fa3.mp3"
+ ],
+ "fa4": [
+  "pinyin",
+  "fa4.mp3"
+ ],
+ "fan2": [
+  "pinyin",
+  "fan2.mp3"
+ ],
+ "fan4": [
+  "pinyin",
+  "fan4.mp3"
+ ],
+ "fang1": [
+  "pinyin",
+  "fang1.mp3"
+ ],
+ "fang2": [
+  "pinyin",
+  "fang2.mp3"
+ ],
+ "fang4": [
+  "pinyin",
+  "fang4.mp3"
+ ],
+ "fei1": [
+  "pinyin",
+  "fei1.mp3"
+ ],
+ "fen1": [
+  "pinyin",
+  "fen1.mp3"
+ ],
+ "feng1": [
+  "pinyin",
+  "feng1.mp3"
+ ],
+ "feng4": [
+  "pinyin",
+  "feng4.mp3"
+ ],
+ "fu1": [
+  "pinyin",
+  "fu1.mp3"
+ ],
+ "fu2": [
+  "pinyin",
+  "fu2.mp3"
+ ],
+ "fu4": [
+  "pinyin",
+  "fu4.mp3"
+ ],
+ "gai4": [
+  "pinyin",
+  "gai4.mp3"
+ ],
+ "gan1": [
+  "pinyin",
+  "gan1.mp3"
+ ],
+ "gan3": [
+  "pinyin",
+  "gan3.mp3"
+ ],
+ "gan4": [
+  "pinyin",
+  "gan4.mp3"
+ ],
+ "gang1": [
+  "pinyin",
+  "gang1.mp3"
+ ],
+ "gang3": [
+  "pinyin",
+  "gang3.mp3"
+ ],
+ "gao1": [
+  "pinyin",
+  "gao1.mp3"
+ ],
+ "ge1": [
+  "pinyin",
+  "ge1.mp3"
+ ],
+ "ge2": [
+  "pinyin",
+  "ge2.mp3"
+ ],
+ "ge4": [
+  "pinyin",
+  "ge4.mp3"
+ ],
+ "gei3": [
+  "pinyin",
+  "gei3.mp3"
+ ],
+ "gen1": [
+  "pinyin",
+  "gen1.mp3"
+ ],
+ "gong1": [
+  "pinyin",
+  "gong1.mp3"
+ ],
+ "gou1": [
+  "pinyin",
+  "gou1.mp3"
+ ],
+ "gou3": [
+  "pinyin",
+  "gou3.mp3"
+ ],
+ "gou4": [
+  "pinyin",
+  "gou4.mp3"
+ ],
+ "gu1": [
+  "pinyin",
+  "gu1.mp3"
+ ],
+ "gu3": [
+  "pinyin",
+  "gu3.mp3"
+ ],
+ "gua1": [
+  "pinyin",
+  "gua1.mp3"
+ ],
+ "guan1": [
+  "pinyin",
+  "guan1.mp3"
+ ],
+ "guan3": [
+  "pinyin",
+  "guan3.mp3"
+ ],
+ "gui4": [
+  "pinyin",
+  "gui4.mp3"
+ ],
+ "guo2": [
+  "pinyin",
+  "guo2.mp3"
+ ],
+ "guo3": [
+  "pinyin",
+  "guo3.mp3"
+ ],
+ "guo4": [
+  "pinyin",
+  "guo4.mp3"
+ ],
+ "ha1": [
+  "pinyin",
+  "ha1.mp3"
+ ],
+ "hai2": [
+  "pinyin",
+  "hai2.mp3"
+ ],
+ "hai3": [
+  "pinyin",
+  "hai3.mp3"
+ ],
+ "hai4": [
+  "pinyin",
+  "hai4.mp3"
+ ],
+ "han2": [
+  "pinyin",
+  "han2.mp3"
+ ],
+ "han4": [
+  "pinyin",
+  "han4.mp3"
+ ],
+ "hang2": [
+  "pinyin",
+  "hang2.mp3"
+ ],
+ "hao3": [
+  "pinyin",
+  "hao3.mp3"
+ ],
+ "hao4": [
+  "pinyin",
+  "hao4.mp3"
+ ],
+ "he1": [
+  "pinyin",
+  "he1.mp3"
+ ],
+ "he2": [
+  "pinyin",
+  "he2.mp3"
+ ],
+ "hei1": [
+  "pinyin",
+  "hei1.mp3"
+ ],
+ "hen3": [
+  "pinyin",
+  "hen3.mp3"
+ ],
+ "heng2": [
+  "pinyin",
+  "heng2.mp3"
+ ],
+ "hong2": [
+  "pinyin",
+  "hong2.mp3"
+ ],
+ "hou4": [
+  "pinyin",
+  "hou4.mp3"
+ ],
+ "hu2": [
+  "pinyin",
+  "hu2.mp3"
+ ],
+ "hu4": [
+  "pinyin",
+  "hu4.mp3"
+ ],
+ "hua2": [
+  "pinyin",
+  "hua2.mp3"
+ ],
+ "hua4": [
+  "pinyin",
+  "hua4.mp3"
+ ],
+ "huai2": [
+  "pinyin",
+  "huai2.mp3"
+ ],
+ "huan1": [
+  "pinyin",
+  "huan1.mp3"
+ ],
+ "huan2": [
+  "pinyin",
+  "huan2.mp3"
+ ],
+ "huan4": [
+  "pinyin",
+  "huan4.mp3"
+ ],
+ "hui2": [
+  "pinyin",
+  "hui2.mp3"
+ ],
+ "hui4": [
+  "pinyin",
+  "hui4.mp3"
+ ],
+ "huo3": [
+  "pinyin",
+  "huo3.mp3"
+ ],
+ "huo4": [
+  "pinyin",
+  "huo4.mp3"
+ ],
+ "ji1": [
+  "pinyin",
+  "ji1.mp3"
+ ],
+ "ji2": [
+  "pinyin",
+  "ji2.mp3"
+ ],
+ "ji3": [
+  "pinyin",
+  "ji3.mp3"
+ ],
+ "ji4": [
+  "pinyin",
+  "ji4.mp3"
+ ],
+ "jia1": [
+  "pinyin",
+  "jia1.mp3"
+ ],
+ "jia4": [
+  "pinyin",
+  "jia4.mp3"
+ ],
+ "jian1": [
+  "pinyin",
+  "jian1.mp3"
+ ],
+ "jian3": [
+  "pinyin",
+  "jian3.mp3"
+ ],
+ "jian4": [
+  "pinyin",
+  "jian4.mp3"
+ ],
+ "jiang1": [
+  "pinyin",
+  "jiang1.mp3"
+ ],
+ "jiang3": [
+  "pinyin",
+  "jiang3.mp3"
+ ],
+ "jiao1": [
+  "pinyin",
+  "jiao1.mp3"
+ ],
+ "jiao3": [
+  "pinyin",
+  "jiao3.mp3"
+ ],
+ "jiao4": [
+  "pinyin",
+  "jiao4.mp3"
+ ],
+ "jie2": [
+  "pinyin",
+  "jie2.mp3"
+ ],
+ "jie3": [
+  "pinyin",
+  "jie3.mp3"
+ ],
+ "jie4": [
+  "pinyin",
+  "jie4.mp3"
+ ],
+ "jin1": [
+  "pinyin",
+  "jin1.mp3"
+ ],
+ "jin3": [
+  "pinyin",
+  "jin3.mp3"
+ ],
+ "jing1": [
+  "pinyin",
+  "jing1.mp3"
+ ],
+ "jing4": [
+  "pinyin",
+  "jing4.mp3"
+ ],
+ "jiu1": [
+  "pinyin",
+  "jiu1.mp3"
+ ],
+ "jiu3": [
+  "pinyin",
+  "jiu3.mp3"
+ ],
+ "jiu4": [
+  "pinyin",
+  "jiu4.mp3"
+ ],
+ "ju2": [
+  "pinyin",
+  "ju2.mp3"
+ ],
+ "ju4": [
+  "pinyin",
+  "ju4.mp3"
+ ],
+ "jue2": [
+  "pinyin",
+  "jue2.mp3"
+ ],
+ "ka1": [
+  "pinyin",
+  "ka1.mp3"
+ ],
+ "kai1": [
+  "pinyin",
+  "kai1.mp3"
+ ],
+ "kan4": [
+  "pinyin",
+  "kan4.mp3"
+ ],
+ "kang1": [
+  "pinyin",
+  "kang1.mp3"
+ ],
+ "kang4": [
+  "pinyin",
+  "kang4.mp3"
+ ],
+ "kao3": [
+  "pinyin",
+  "kao3.mp3"
+ ],
+ "kao4": [
+  "pinyin",
+  "kao4.mp3"
+ ],
+ "ke1": [
+  "pinyin",
+  "ke1.mp3"
+ ],
+ "ke3": [
+  "pinyin",
+  "ke3.mp3"
+ ],
+ "ke4": [
+  "pinyin",
+  "ke4.mp3"
+ ],
+ "kou3": [
+  "pinyin",
+  "kou3.mp3"
+ ],
+ "ku4": [
+  "pinyin",
+  "ku4.mp3"
+ ],
+ "kuai4": [
+  "pinyin",
+  "kuai4.mp3"
+ ],
+ "kuang1": [
+  "pinyin",
+  "kuang1.mp3"
+ ],
+ "kui4": [
+  "pinyin",
+  "kui4.mp3"
+ ],
+ "kun4": [
+  "pinyin",
+  "kun4.mp3"
+ ],
+ "la5": [
+  "tan",
+  "la5_啦.flac"
+ ],
+ "lai2": [
+  "pinyin",
+  "lai2.mp3"
+ ],
+ "lan2": [
+  "pinyin",
+  "lan2.mp3"
+ ],
+ "lan3": [
+  "pinyin",
+  "lan3.mp3"
+ ],
+ "lao3": [
+  "pinyin",
+  "lao3.mp3"
+ ],
+ "le4": [
+  "pinyin",
+  "le4.mp3"
+ ],
+ "le5": [
+  "pinyin",
+  "le5.mp3"
+ ],
+ "lei3": [
+  "pinyin",
+  "lei3.mp3"
+ ],
+ "li2": [
+  "pinyin",
+  "li2.mp3"
+ ],
+ "li3": [
+  "pinyin",
+  "li3.mp3"
+ ],
+ "li4": [
+  "pinyin",
+  "li4.mp3"
+ ],
+ "lian2": [
+  "pinyin",
+  "lian2.mp3"
+ ],
+ "lian4": [
+  "pinyin",
+  "lian4.mp3"
+ ],
+ "liang3": [
+  "pinyin",
+  "liang3.mp3"
+ ],
+ "liang4": [
+  "pinyin",
+  "liang4.mp3"
+ ],
+ "liao4": [
+  "pinyin",
+  "liao4.mp3"
+ ],
+ "ling2": [
+  "pinyin",
+  "ling2.mp3"
+ ],
+ "liu2": [
+  "pinyin",
+  "liu2.mp3"
+ ],
+ "liu4": [
+  "pinyin",
+  "liu4.mp3"
+ ],
+ "long2": [
+  "pinyin",
+  "long2.mp3"
+ ],
+ "lu2": [
+  "pinyin",
+  "lu2.mp3"
+ ],
+ "lun2": [
+  "pinyin",
+  "lun2.mp3"
+ ],
+ "lun4": [
+  "pinyin",
+  "lun4.mp3"
+ ],
+ "luo1": [
+  "pinyin",
+  "luo1.mp3"
+ ],
+ "luo2": [
+  "pinyin",
+  "luo2.mp3"
+ ],
+ "ma1": [
+  "pinyin",
+  "ma1.mp3"
+ ],
+ "ma2": [
+  "pinyin",
+  "ma2.mp3"
+ ],
+ "ma3": [
+  "pinyin",
+  "ma3.mp3"
+ ],
+ "ma4": [
+  "pinyin",
+  "ma4.mp3"
+ ],
+ "ma5": [
+  "pinyin",
+  "ma5.mp3"
+ ],
+ "mai3": [
+  "pinyin",
+  "mai3.mp3"
+ ],
+ "mai4": [
+  "pinyin",
+  "mai4.mp3"
+ ],
+ "man3": [
+  "pinyin",
+  "man3.mp3"
+ ],
+ "man4": [
+  "pinyin",
+  "man4.mp3"
+ ],
+ "mang2": [
+  "pinyin",
+  "mang2.mp3"
+ ],
+ "mao1": [
+  "pinyin",
+  "mao1.mp3"
+ ],
+ "mao2": [
+  "pinyin",
+  "mao2.mp3"
+ ],
+ "mao4": [
+  "pinyin",
+  "mao4.mp3"
+ ],
+ "mei2": [
+  "pinyin",
+  "mei2.mp3"
+ ],
+ "mei3": [
+  "pinyin",
+  "mei3.mp3"
+ ],
+ "mei4": [
+  "pinyin",
+  "mei4.mp3"
+ ],
+ "men2": [
+  "pinyin",
+  "men2.mp3"
+ ],
+ "men4": [
+  "pinyin",
+  "men4.mp3"
+ ],
+ "men5": [
+  "tan",
+  "men5_们.flac"
+ ],
+ "mi3": [
+  "pinyin",
+  "mi3.mp3"
+ ],
+ "mi4": [
+  "pinyin",
+  "mi4.mp3"
+ ],
+ "mian2": [
+  "pinyin",
+  "mian2.mp3"
+ ],
+ "mian4": [
+  "pinyin",
+  "mian4.mp3"
+ ],
+ "miao3": [
+  "pinyin",
+  "miao3.mp3"
+ ],
+ "min2": [
+  "pinyin",
+  "min2.mp3"
+ ],
+ "ming2": [
+  "pinyin",
+  "ming2.mp3"
+ ],
+ "ming4": [
+  "pinyin",
+  "ming4.mp3"
+ ],
+ "mo2": [
+  "pinyin",
+  "mo2.mp3"
+ ],
+ "mo4": [
+  "pinyin",
+  "mo4.mp3"
+ ],
+ "mu3": [
+  "pinyin",
+  "mu3.mp3"
+ ],
+ "mu4": [
+  "pinyin",
+  "mu4.mp3"
+ ],
+ "na2": [
+  "pinyin",
+  "na2.mp3"
+ ],
+ "na3": [
+  "pinyin",
+  "na3.mp3"
+ ],
+ "na4": [
+  "pinyin",
+  "na4.mp3"
+ ],
+ "nai3": [
+  "pinyin",
+  "nai3.mp3"
+ ],
+ "nai4": [
+  "pinyin",
+  "nai4.mp3"
+ ],
+ "nan2": [
+  "pinyin",
+  "nan2.mp3"
+ ],
+ "nao3": [
+  "pinyin",
+  "nao3.mp3"
+ ],
+ "nao4": [
+  "pinyin",
+  "nao4.mp3"
+ ],
+ "ne5": [
+  "pinyin",
+  "ne5.mp3"
+ ],
+ "nei4": [
+  "pinyin",
+  "nei4.mp3"
+ ],
+ "neng2": [
+  "pinyin",
+  "neng2.mp3"
+ ],
+ "ni2": [
+  "pinyin",
+  "ni2.mp3"
+ ],
+ "ni3": [
+  "pinyin",
+  "ni3.mp3"
+ ],
+ "nian2": [
+  "pinyin",
+  "nian2.mp3"
+ ],
+ "niao3": [
+  "pinyin",
+  "niao3.mp3"
+ ],
+ "nin2": [
+  "pinyin",
+  "nin2.mp3"
+ ],
+ "niu1": [
+  "pinyin",
+  "niu1.mp3"
+ ],
+ "niu2": [
+  "pinyin",
+  "niu2.mp3"
+ ],
+ "niu3": [
+  "pinyin",
+  "niu3.mp3"
+ ],
+ "nuu3": [
+  "pinyin",
+  "nuu3.mp3"
+ ],
+ "o1": [
+  "chen",
+  "cmn-o1.mp3"
+ ],
+ "ou1": [
+  "pinyin",
+  "ou1.mp3"
+ ],
+ "pa2": [
+  "pinyin",
+  "pa2.mp3"
+ ],
+ "pai2": [
+  "pinyin",
+  "pai2.mp3"
+ ],
+ "pan1": [
+  "pinyin",
+  "pan1.mp3"
+ ],
+ "pan2": [
+  "pinyin",
+  "pan2.mp3"
+ ],
+ "pang2": [
+  "pinyin",
+  "pang2.mp3"
+ ],
+ "pao4": [
+  "pinyin",
+  "pao4.mp3"
+ ],
+ "pen1": [
+  "pinyin",
+  "pen1.mp3"
+ ],
+ "peng2": [
+  "pinyin",
+  "peng2.mp3"
+ ],
+ "pi2": [
+  "pinyin",
+  "pi2.mp3"
+ ],
+ "pi4": [
+  "pinyin",
+  "pi4.mp3"
+ ],
+ "pian1": [
+  "pinyin",
+  "pian1.mp3"
+ ],
+ "pian4": [
+  "pinyin",
+  "pian4.mp3"
+ ],
+ "piao1": [
+  "pinyin",
+  "piao1.mp3"
+ ],
+ "piao4": [
+  "pinyin",
+  "piao4.mp3"
+ ],
+ "pie1": [
+  "pinyin",
+  "pie1.mp3"
+ ],
+ "ping2": [
+  "pinyin",
+  "ping2.mp3"
+ ],
+ "po1": [
+  "pinyin",
+  "po1.mp3"
+ ],
+ "po2": [
+  "pinyin",
+  "po2.mp3"
+ ],
+ "pu2": [
+  "pinyin",
+  "pu2.mp3"
+ ],
+ "pu3": [
+  "pinyin",
+  "pu3.mp3"
+ ],
+ "qi1": [
+  "pinyin",
+  "qi1.mp3"
+ ],
+ "qi2": [
+  "pinyin",
+  "qi2.mp3"
+ ],
+ "qi3": [
+  "pinyin",
+  "qi3.mp3"
+ ],
+ "qi4": [
+  "pinyin",
+  "qi4.mp3"
+ ],
+ "qian1": [
+  "pinyin",
+  "qian1.mp3"
+ ],
+ "qian2": [
+  "pinyin",
+  "qian2.mp3"
+ ],
+ "qian4": [
+  "pinyin",
+  "qian4.mp3"
+ ],
+ "qiao3": [
+  "pinyin",
+  "qiao3.mp3"
+ ],
+ "qin2": [
+  "pinyin",
+  "qin2.mp3"
+ ],
+ "qing1": [
+  "pinyin",
+  "qing1.mp3"
+ ],
+ "qing2": [
+  "pinyin",
+  "qing2.mp3"
+ ],
+ "qing3": [
+  "pinyin",
+  "qing3.mp3"
+ ],
+ "qing4": [
+  "pinyin",
+  "qing4.mp3"
+ ],
+ "qiu2": [
+  "pinyin",
+  "qiu2.mp3"
+ ],
+ "qu4": [
+  "pinyin",
+  "qu4.mp3"
+ ],
+ "ran2": [
+  "pinyin",
+  "ran2.mp3"
+ ],
+ "rang4": [
+  "pinyin",
+  "rang4.mp3"
+ ],
+ "re4": [
+  "pinyin",
+  "re4.mp3"
+ ],
+ "ren2": [
+  "pinyin",
+  "ren2.mp3"
+ ],
+ "ren4": [
+  "pinyin",
+  "ren4.mp3"
+ ],
+ "ri4": [
+  "pinyin",
+  "ri4.mp3"
+ ],
+ "rou4": [
+  "pinyin",
+  "rou4.mp3"
+ ],
+ "ru2": [
+  "pinyin",
+  "ru2.mp3"
+ ],
+ "rui4": [
+  "pinyin",
+  "rui4.mp3"
+ ],
+ "run4": [
+  "pinyin",
+  "run4.mp3"
+ ],
+ "san1": [
+  "pinyin",
+  "san1.mp3"
+ ],
+ "san3": [
+  "pinyin",
+  "san3.mp3"
+ ],
+ "sang3": [
+  "chen",
+  "cmn-sang3.mp3"
+ ],
+ "sao3": [
+  "pinyin",
+  "sao3.mp3"
+ ],
+ "se4": [
+  "pinyin",
+  "se4.mp3"
+ ],
+ "sha1": [
+  "pinyin",
+  "sha1.mp3"
+ ],
+ "shan1": [
+  "pinyin",
+  "shan1.mp3"
+ ],
+ "shan3": [
+  "pinyin",
+  "shan3.mp3"
+ ],
+ "shang1": [
+  "pinyin",
+  "shang1.mp3"
+ ],
+ "shang4": [
+  "pinyin",
+  "shang4.mp3"
+ ],
+ "shao1": [
+  "pinyin",
+  "shao1.mp3"
+ ],
+ "shao3": [
+  "pinyin",
+  "shao3.mp3"
+ ],
+ "she2": [
+  "pinyin",
+  "she2.mp3"
+ ],
+ "shei2": [
+  "pinyin",
+  "shei2.mp3"
+ ],
+ "shen1": [
+  "pinyin",
+  "shen1.mp3"
+ ],
+ "shen2": [
+  "pinyin",
+  "shen2.mp3"
+ ],
+ "shen3": [
+  "pinyin",
+  "shen3.mp3"
+ ],
+ "sheng1": [
+  "pinyin",
+  "sheng1.mp3"
+ ],
+ "shi1": [
+  "pinyin",
+  "shi1.mp3"
+ ],
+ "shi2": [
+  "pinyin",
+  "shi2.mp3"
+ ],
+ "shi4": [
+  "pinyin",
+  "shi4.mp3"
+ ],
+ "shou3": [
+  "pinyin",
+  "shou3.mp3"
+ ],
+ "shou4": [
+  "pinyin",
+  "shou4.mp3"
+ ],
+ "shu1": [
+  "pinyin",
+  "shu1.mp3"
+ ],
+ "shu4": [
+  "pinyin",
+  "shu4.mp3"
+ ],
+ "shuai4": [
+  "pinyin",
+  "shuai4.mp3"
+ ],
+ "shuang1": [
+  "pinyin",
+  "shuang1.mp3"
+ ],
+ "shui3": [
+  "pinyin",
+  "shui3.mp3"
+ ],
+ "shui4": [
+  "pinyin",
+  "shui4.mp3"
+ ],
+ "shun4": [
+  "pinyin",
+  "shun4.mp3"
+ ],
+ "shuo1": [
+  "pinyin",
+  "shuo1.mp3"
+ ],
+ "shuo4": [
+  "pinyin",
+  "shuo4.mp3"
+ ],
+ "si1": [
+  "pinyin",
+  "si1.mp3"
+ ],
+ "si3": [
+  "pinyin",
+  "si3.mp3"
+ ],
+ "si4": [
+  "pinyin",
+  "si4.mp3"
+ ],
+ "song4": [
+  "pinyin",
+  "song4.mp3"
+ ],
+ "su4": [
+  "pinyin",
+  "su4.mp3"
+ ],
+ "sui4": [
+  "pinyin",
+  "sui4.mp3"
+ ],
+ "suo1": [
+  "pinyin",
+  "suo1.mp3"
+ ],
+ "suo3": [
+  "pinyin",
+  "suo3.mp3"
+ ],
+ "ta1": [
+  "pinyin",
+  "ta1.mp3"
+ ],
+ "tai2": [
+  "pinyin",
+  "tai2.mp3"
+ ],
+ "tai4": [
+  "pinyin",
+  "tai4.mp3"
+ ],
+ "tan2": [
+  "pinyin",
+  "tan2.mp3"
+ ],
+ "tan4": [
+  "pinyin",
+  "tan4.mp3"
+ ],
+ "tang2": [
+  "pinyin",
+  "tang2.mp3"
+ ],
+ "tao2": [
+  "pinyin",
+  "tao2.mp3"
+ ],
+ "tao3": [
+  "pinyin",
+  "tao3.mp3"
+ ],
+ "tao4": [
+  "pinyin",
+  "tao4.mp3"
+ ],
+ "teng2": [
+  "pinyin",
+  "teng2.mp3"
+ ],
+ "ti1": [
+  "pinyin",
+  "ti1.mp3"
+ ],
+ "ti2": [
+  "pinyin",
+  "ti2.mp3"
+ ],
+ "ti3": [
+  "pinyin",
+  "ti3.mp3"
+ ],
+ "ti4": [
+  "pinyin",
+  "ti4.mp3"
+ ],
+ "tian1": [
+  "pinyin",
+  "tian1.mp3"
+ ],
+ "tiao2": [
+  "pinyin",
+  "tiao2.mp3"
+ ],
+ "tiao4": [
+  "pinyin",
+  "tiao4.mp3"
+ ],
+ "tie1": [
+  "pinyin",
+  "tie1.mp3"
+ ],
+ "tie3": [
+  "pinyin",
+  "tie3.mp3"
+ ],
+ "ting1": [
+  "pinyin",
+  "ting1.mp3"
+ ],
+ "ting2": [
+  "pinyin",
+  "ting2.mp3"
+ ],
+ "tong2": [
+  "pinyin",
+  "tong2.mp3"
+ ],
+ "tou2": [
+  "pinyin",
+  "tou2.mp3"
+ ],
+ "tou4": [
+  "pinyin",
+  "tou4.mp3"
+ ],
+ "tu1": [
+  "pinyin",
+  "tu1.mp3"
+ ],
+ "tu2": [
+  "pinyin",
+  "tu2.mp3"
+ ],
+ "tui3": [
+  "pinyin",
+  "tui3.mp3"
+ ],
+ "tun1": [
+  "pinyin",
+  "tun1.mp3"
+ ],
+ "tuo1": [
+  "pinyin",
+  "tuo1.mp3"
+ ],
+ "wai4": [
+  "pinyin",
+  "wai4.mp3"
+ ],
+ "wan1": [
+  "pinyin",
+  "wan1.mp3"
+ ],
+ "wan2": [
+  "pinyin",
+  "wan2.mp3"
+ ],
+ "wan3": [
+  "pinyin",
+  "wan3.mp3"
+ ],
+ "wan4": [
+  "pinyin",
+  "wan4.mp3"
+ ],
+ "wang2": [
+  "pinyin",
+  "wang2.mp3"
+ ],
+ "wei2": [
+  "pinyin",
+  "wei2.mp3"
+ ],
+ "wei4": [
+  "pinyin",
+  "wei4.mp3"
+ ],
+ "wen1": [
+  "pinyin",
+  "wen1.mp3"
+ ],
+ "wen2": [
+  "pinyin",
+  "wen2.mp3"
+ ],
+ "wen4": [
+  "pinyin",
+  "wen4.mp3"
+ ],
+ "wo3": [
+  "pinyin",
+  "wo3.mp3"
+ ],
+ "wo4": [
+  "pinyin",
+  "wo4.mp3"
+ ],
+ "wu3": [
+  "pinyin",
+  "wu3.mp3"
+ ],
+ "wu4": [
+  "pinyin",
+  "wu4.mp3"
+ ],
+ "xi1": [
+  "pinyin",
+  "xi1.mp3"
+ ],
+ "xi2": [
+  "pinyin",
+  "xi2.mp3"
+ ],
+ "xi3": [
+  "pinyin",
+  "xi3.mp3"
+ ],
+ "xi4": [
+  "pinyin",
+  "xi4.mp3"
+ ],
+ "xia4": [
+  "pinyin",
+  "xia4.mp3"
+ ],
+ "xian1": [
+  "pinyin",
+  "xian1.mp3"
+ ],
+ "xian4": [
+  "pinyin",
+  "xian4.mp3"
+ ],
+ "xiang1": [
+  "pinyin",
+  "xiang1.mp3"
+ ],
+ "xiang3": [
+  "pinyin",
+  "xiang3.mp3"
+ ],
+ "xiao3": [
+  "pinyin",
+  "xiao3.mp3"
+ ],
+ "xiao4": [
+  "pinyin",
+  "xiao4.mp3"
+ ],
+ "xie2": [
+  "pinyin",
+  "xie2.mp3"
+ ],
+ "xie3": [
+  "pinyin",
+  "xie3.mp3"
+ ],
+ "xie4": [
+  "pinyin",
+  "xie4.mp3"
+ ],
+ "xin1": [
+  "pinyin",
+  "xin1.mp3"
+ ],
+ "xin4": [
+  "pinyin",
+  "xin4.mp3"
+ ],
+ "xing1": [
+  "pinyin",
+  "xing1.mp3"
+ ],
+ "xing2": [
+  "pinyin",
+  "xing2.mp3"
+ ],
+ "xing4": [
+  "pinyin",
+  "xing4.mp3"
+ ],
+ "xiong2": [
+  "pinyin",
+  "xiong2.mp3"
+ ],
+ "xiu1": [
+  "chen",
+  "cmn-xiu1.mp3"
+ ],
+ "xiu4": [
+  "pinyin",
+  "xiu4.mp3"
+ ],
+ "xu4": [
+  "pinyin",
+  "xu4.mp3"
+ ],
+ "xue2": [
+  "pinyin",
+  "xue2.mp3"
+ ],
+ "ya1": [
+  "pinyin",
+  "ya1.mp3"
+ ],
+ "ya2": [
+  "pinyin",
+  "ya2.mp3"
+ ],
+ "ya4": [
+  "pinyin",
+  "ya4.mp3"
+ ],
+ "yan2": [
+  "pinyin",
+  "yan2.mp3"
+ ],
+ "yan3": [
+  "pinyin",
+  "yan3.mp3"
+ ],
+ "yang2": [
+  "pinyin",
+  "yang2.mp3"
+ ],
+ "yang4": [
+  "pinyin",
+  "yang4.mp3"
+ ],
+ "yao1": [
+  "pinyin",
+  "yao1.mp3"
+ ],
+ "yao2": [
+  "pinyin",
+  "yao2.mp3"
+ ],
+ "yao4": [
+  "pinyin",
+  "yao4.mp3"
+ ],
+ "ye1": [
+  "pinyin",
+  "ye1.mp3"
+ ],
+ "ye2": [
+  "pinyin",
+  "ye2.mp3"
+ ],
+ "ye3": [
+  "pinyin",
+  "ye3.mp3"
+ ],
+ "ye4": [
+  "pinyin",
+  "ye4.mp3"
+ ],
+ "yi1": [
+  "pinyin",
+  "yi1.mp3"
+ ],
+ "yi2": [
+  "pinyin",
+  "yi2.mp3"
+ ],
+ "yi3": [
+  "pinyin",
+  "yi3.mp3"
+ ],
+ "yi4": [
+  "pinyin",
+  "yi4.mp3"
+ ],
+ "yin1": [
+  "pinyin",
+  "yin1.mp3"
+ ],
+ "yin2": [
+  "pinyin",
+  "yin2.mp3"
+ ],
+ "yin4": [
+  "pinyin",
+  "yin4.mp3"
+ ],
+ "ying1": [
+  "pinyin",
+  "ying1.mp3"
+ ],
+ "ying3": [
+  "pinyin",
+  "ying3.mp3"
+ ],
+ "yong3": [
+  "pinyin",
+  "yong3.mp3"
+ ],
+ "you1": [
+  "pinyin",
+  "you1.mp3"
+ ],
+ "you2": [
+  "pinyin",
+  "you2.mp3"
+ ],
+ "you3": [
+  "pinyin",
+  "you3.mp3"
+ ],
+ "you4": [
+  "pinyin",
+  "you4.mp3"
+ ],
+ "yu2": [
+  "pinyin",
+  "yu2.mp3"
+ ],
+ "yu3": [
+  "pinyin",
+  "yu3.mp3"
+ ],
+ "yuan2": [
+  "pinyin",
+  "yuan2.mp3"
+ ],
+ "yuan4": [
+  "pinyin",
+  "yuan4.mp3"
+ ],
+ "yue4": [
+  "pinyin",
+  "yue4.mp3"
+ ],
+ "yun2": [
+  "pinyin",
+  "yun2.mp3"
+ ],
+ "yun4": [
+  "pinyin",
+  "yun4.mp3"
+ ],
+ "zai3": [
+  "pinyin",
+  "zai3.mp3"
+ ],
+ "zai4": [
+  "pinyin",
+  "zai4.mp3"
+ ],
+ "zan2": [
+  "pinyin",
+  "zan2.mp3"
+ ],
+ "zao3": [
+  "pinyin",
+  "zao3.mp3"
+ ],
+ "zen3": [
+  "pinyin",
+  "zen3.mp3"
+ ],
+ "zeng1": [
+  "pinyin",
+  "zeng1.mp3"
+ ],
+ "zhai1": [
+  "pinyin",
+  "zhai1.mp3"
+ ],
+ "zhai4": [
+  "chen",
+  "cmn-zhai4.mp3"
+ ],
+ "zhan4": [
+  "pinyin",
+  "zhan4.mp3"
+ ],
+ "zhang1": [
+  "pinyin",
+  "zhang1.mp3"
+ ],
+ "zhang3": [
+  "pinyin",
+  "zhang3.mp3"
+ ],
+ "zhang4": [
+  "pinyin",
+  "zhang4.mp3"
+ ],
+ "zhao2": [
+  "pinyin",
+  "zhao2.mp3"
+ ],
+ "zhao3": [
+  "pinyin",
+  "zhao3.mp3"
+ ],
+ "zhao4": [
+  "pinyin",
+  "zhao4.mp3"
+ ],
+ "zhe2": [
+  "pinyin",
+  "zhe2.mp3"
+ ],
+ "zhe3": [
+  "pinyin",
+  "zhe3.mp3"
+ ],
+ "zhe4": [
+  "pinyin",
+  "zhe4.mp3"
+ ],
+ "zhe5": [
+  "tan",
+  "zhe5_着.flac"
+ ],
+ "zhen1": [
+  "pinyin",
+  "zhen1.mp3"
+ ],
+ "zhen3": [
+  "pinyin",
+  "zhen3.mp3"
+ ],
+ "zhen4": [
+  "pinyin",
+  "zhen4.mp3"
+ ],
+ "zheng3": [
+  "pinyin",
+  "zheng3.mp3"
+ ],
+ "zheng4": [
+  "pinyin",
+  "zheng4.mp3"
+ ],
+ "zhi1": [
+  "pinyin",
+  "zhi1.mp3"
+ ],
+ "zhi3": [
+  "pinyin",
+  "zhi3.mp3"
+ ],
+ "zhi4": [
+  "pinyin",
+  "zhi4.mp3"
+ ],
+ "zhong1": [
+  "pinyin",
+  "zhong1.mp3"
+ ],
+ "zhou1": [
+  "pinyin",
+  "zhou1.mp3"
+ ],
+ "zhu1": [
+  "pinyin",
+  "zhu1.mp3"
+ ],
+ "zhu2": [
+  "pinyin",
+  "zhu2.mp3"
+ ],
+ "zhu3": [
+  "pinyin",
+  "zhu3.mp3"
+ ],
+ "zhu4": [
+  "pinyin",
+  "zhu4.mp3"
+ ],
+ "zhuang1": [
+  "pinyin",
+  "zhuang1.mp3"
+ ],
+ "zhuo1": [
+  "pinyin",
+  "zhuo1.mp3"
+ ],
+ "zhuo2": [
+  "pinyin",
+  "zhuo2.mp3"
+ ],
+ "zi3": [
+  "pinyin",
+  "zi3.mp3"
+ ],
+ "zi4": [
+  "pinyin",
+  "zi4.mp3"
+ ],
+ "zong3": [
+  "pinyin",
+  "zong3.mp3"
+ ],
+ "zou3": [
+  "pinyin",
+  "zou3.mp3"
+ ],
+ "zu2": [
+  "pinyin",
+  "zu2.mp3"
+ ],
+ "zu3": [
+  "pinyin",
+  "zu3.mp3"
+ ],
+ "zui4": [
+  "pinyin",
+  "zui4.mp3"
+ ],
+ "zuo2": [
+  "pinyin",
+  "zuo2.mp3"
+ ],
+ "zuo3": [
+  "pinyin",
+  "zuo3.mp3"
+ ],
+ "zuo4": [
+  "pinyin",
+  "zuo4.mp3"
+ ],
+ "w-6": [
+  "tan",
+  "yi2xia4_一下.flac"
+ ],
+ "w-19": [
+  "cong",
+  "yi4zhou1_一周.flac"
+ ],
+ "w-23": [
+  "tan",
+  "yi4dianr3_一点儿.flac"
+ ],
+ "w-31": [
+  "tan",
+  "zhang4fu5_丈夫.flac"
+ ],
+ "w-38": [
+  "tan",
+  "shang4wu3_上午.flac"
+ ],
+ "w-39": [
+  "tan",
+  "shang4xue2_上学.flac"
+ ],
+ "w-40": [
+  "tan",
+  "shang4ban1_上班.flac"
+ ],
+ "w-41": [
+  "tan",
+  "shang4ke4_上课.flac"
+ ],
+ "w-42": [
+  "cong",
+  "shang4mian4_上面.flac"
+ ],
+ "w-44": [
+  "tan",
+  "xia4wu3_下午.flac"
+ ],
+ "w-50": [
+  "tan",
+  "xia4ban1_下班.flac"
+ ],
+ "w-51": [
+  "tan",
+  "xia4ke4_下课.flac"
+ ],
+ "w-56": [
+  "cong",
+  "bu4ke4qi5_不客气.flac"
+ ],
+ "w-57": [
+  "tan",
+  "bu2shi4_不是.flac"
+ ],
+ "w-60": [
+  "tan",
+  "bu4xing2_不行.flac"
+ ],
+ "w-61": [
+  "tan",
+  "bu4yao4jin3_不要紧.flac"
+ ],
+ "w-62": [
+  "tan",
+  "bu4jian4de5_不见得.flac"
+ ],
+ "w-64": [
+  "tan",
+  "shi4jie4_世界.flac"
+ ],
+ "w-66": [
+  "tan",
+  "dong1bian1_东边.flac"
+ ],
+ "w-72": [
+  "tan",
+  "zhong1wu3_中午.flac"
+ ],
+ "w-79": [
+  "tan",
+  "zhu2guan3_主管.flac"
+ ],
+ "w-88": [
+  "tan",
+  "mai3mai4_买卖.flac"
+ ],
+ "w-91": [
+  "tan",
+  "shi4qing5_事情.flac"
+ ],
+ "w-100": [
+  "tan",
+  "ren2men5_人们.flac"
+ ],
+ "w-102": [
+  "tan",
+  "ren2min2bi4_人民币.flac"
+ ],
+ "w-103": [
+  "tan",
+  "shen2me5_什么.flac"
+ ],
+ "w-104": [
+  "cong",
+  "shen2me5shi2hou5_什么时候？.flac"
+ ],
+ "w-105": [
+  "tan",
+  "jin1tian1_今天.flac"
+ ],
+ "w-120": [
+  "tan",
+  "jin1nian2_今年.flac"
+ ],
+ "w-127": [
+  "tan",
+  "ta1men5_他们.flac"
+ ],
+ "w-161": [
+  "tan",
+  "yi3qian2_以前.flac"
+ ],
+ "w-162": [
+  "tan",
+  "yi3hou4_以后.flac"
+ ],
+ "w-163": [
+  "tan",
+  "xiu1xi5_休息.flac"
+ ],
+ "w-165": [
+  "tan",
+  "shang1kou3_伤口.flac"
+ ],
+ "w-167": [
+  "tan",
+  "bo2bo5_伯伯.flac"
+ ],
+ "w-168": [
+  "tan",
+  "bo2mu3_伯母.flac"
+ ],
+ "w-177": [
+  "tan",
+  "ni3men5_你们.flac"
+ ],
+ "w-193": [
+  "cong",
+  "ni3jiao4shen2me5ming2zi5_你叫什么名字？.flac"
+ ],
+ "w-200": [
+  "cong",
+  "ni2hao3_你好！.flac"
+ ],
+ "w-201": [
+  "cong",
+  "ni2hao3ma5_你好吗？.flac"
+ ],
+ "w-253": [
+  "tan",
+  "jian4kang1_健康.flac"
+ ],
+ "w-254": [
+  "tan",
+  "er2zi5_儿子.flac"
+ ],
+ "w-261": [
+  "tan",
+  "xian1sheng5_先生.flac"
+ ],
+ "w-267": [
+  "tan",
+  "gong1si1_公司.flac"
+ ],
+ "w-268": [
+  "tan",
+  "gong1yuan2_公园.flac"
+ ],
+ "w-269": [
+  "tan",
+  "gong1jin1_公斤.flac"
+ ],
+ "w-273": [
+  "tan",
+  "zai4jian4_再见.flac"
+ ],
+ "w-276": [
+  "cong",
+  "bing1xiang1_冰箱.flac"
+ ],
+ "w-277": [
+  "tan",
+  "ling2chen2_凌晨.flac"
+ ],
+ "w-279": [
+  "tan",
+  "jian2shao3_减少.flac"
+ ],
+ "w-284": [
+  "tan",
+  "chu1sheng1_出生.flac"
+ ],
+ "w-286": [
+  "tan",
+  "fen1zhong1_分钟.flac"
+ ],
+ "w-290": [
+  "tan",
+  "qian2tou5_前头.flac"
+ ],
+ "w-291": [
+  "cong",
+  "qian2mian4_前面.flac"
+ ],
+ "w-294": [
+  "tan",
+  "ban4fa3_办法.flac"
+ ],
+ "w-297": [
+  "tan",
+  "jia1you2_加油.flac"
+ ],
+ "w-298": [
+  "tan",
+  "jia1ban1_加班.flac"
+ ],
+ "w-299": [
+  "tan",
+  "zhu4li3_助理.flac"
+ ],
+ "w-300": [
+  "tan",
+  "bao1zi5_包子.flac"
+ ],
+ "w-302": [
+  "tan",
+  "yi1sheng1_医生.flac"
+ ],
+ "w-303": [
+  "tan",
+  "yi1yuan4_医院.flac"
+ ],
+ "w-319": [
+  "tan",
+  "bo2shi4_博士.flac"
+ ],
+ "w-320": [
+  "tan",
+  "bo2wu4guan3_博物馆.flac"
+ ],
+ "w-327": [
+  "tan",
+  "chu2shi1_厨师.flac"
+ ],
+ "w-330": [
+  "tan",
+  "qu4nian2_去年.flac"
+ ],
+ "w-331": [
+  "tan",
+  "can1guan1_参观.flac"
+ ],
+ "w-333": [
+  "tan",
+  "fa1shao1_发烧.flac"
+ ],
+ "w-334": [
+  "tan",
+  "fa1pi2qi5_发脾气.flac"
+ ],
+ "w-335": [
+  "tan",
+  "shu1shu5_叔叔.flac"
+ ],
+ "w-337": [
+  "tan",
+  "bian4hua4_变化.flac"
+ ],
+ "w-340": [
+  "tan",
+  "ju4zi5_句子.flac"
+ ],
+ "w-343": [
+  "tan",
+  "ke3ai4_可爱.flac"
+ ],
+ "w-347": [
+  "tan",
+  "hao4ma3_号码.flac"
+ ],
+ "w-348": [
+  "tan",
+  "si1ji1_司机.flac"
+ ],
+ "w-360": [
+  "tan",
+  "tong2shi4_同事.flac"
+ ],
+ "w-361": [
+  "tan",
+  "tong2xue2_同学.flac"
+ ],
+ "w-365": [
+  "tan",
+  "tong2qing2_同情.flac"
+ ],
+ "w-367": [
+  "tan",
+  "tong2yi4_同意.flac"
+ ],
+ "w-368": [
+  "tan",
+  "ming2zi5_名字.flac"
+ ],
+ "w-369": [
+  "tan",
+  "hou4tian1_后天.flac"
+ ],
+ "w-370": [
+  "tan",
+  "hou4tou5_后头.flac"
+ ],
+ "w-371": [
+  "tan",
+  "hou4nian2_后年.flac"
+ ],
+ "w-372": [
+  "cong",
+  "hou4mian4_后面.flac"
+ ],
+ "w-380": [
+  "cong",
+  "zhou1yi1_周一.flac"
+ ],
+ "w-381": [
+  "cong",
+  "zhou1liu4_周六.flac"
+ ],
+ "w-383": [
+  "cong",
+  "zhou1ri4_周日.flac"
+ ],
+ "w-384": [
+  "tan",
+  "zhou1mo4_周末.flac"
+ ],
+ "w-386": [
+  "tan",
+  "ka1fei1_咖啡.flac"
+ ],
+ "w-388": [
+  "tan",
+  "zan2men5_咱们.flac"
+ ],
+ "w-389": [
+  "tan",
+  "ge1ge5_哥哥.flac"
+ ],
+ "w-396": [
+  "tan",
+  "shang1dian4_商店.flac"
+ ],
+ "w-397": [
+  "tan",
+  "pi2jiu3_啤酒.flac"
+ ],
+ "w-403": [
+  "tan",
+  "xi3huan5_喜欢.flac"
+ ],
+ "w-405": [
+  "tan",
+  "sang3zi5_嗓子.flac"
+ ],
+ "w-410": [
+  "tan",
+  "hui2lai2_回来.flac"
+ ],
+ "w-412": [
+  "tan",
+  "yin1wei4_因为.flac"
+ ],
+ "w-417": [
+  "tan",
+  "guo2jia1_国家.flac"
+ ],
+ "w-418": [
+  "tan",
+  "guo2qing4jie2_国庆节.flac"
+ ],
+ "w-419": [
+  "tan",
+  "guo2qi2_国旗.flac"
+ ],
+ "w-420": [
+  "tan",
+  "guo2ji4_国际.flac"
+ ],
+ "w-421": [
+  "tan",
+  "tu2shu1guan3_图书馆.flac"
+ ],
+ "w-424": [
+  "tan",
+  "di4tu2_地图.flac"
+ ],
+ "w-425": [
+  "tan",
+  "di4tie3_地铁.flac"
+ ],
+ "w-429": [
+  "tan",
+  "fu4xi2_复习.flac"
+ ],
+ "w-430": [
+  "tan",
+  "xia4tian1_夏天.flac"
+ ],
+ "w-431": [
+  "cong",
+  "wai4gong1_外公.flac"
+ ],
+ "w-432": [
+  "tan",
+  "wai4tou5_外头.flac"
+ ],
+ "w-433": [
+  "tan",
+  "wai4po2_外婆.flac"
+ ],
+ "w-437": [
+  "tan",
+  "duo1shao5_多少.flac"
+ ],
+ "w-446": [
+  "tan",
+  "da4yi4_大意.flac"
+ ],
+ "w-448": [
+  "tan",
+  "da4gai4_大概.flac"
+ ],
+ "w-454": [
+  "tan",
+  "tai4tai5_太太.flac"
+ ],
+ "w-455": [
+  "tan",
+  "tou2fa5_头发.flac"
+ ],
+ "w-457": [
+  "tan",
+  "nv3er2_女儿.flac"
+ ],
+ "w-459": [
+  "tan",
+  "nai3nai5_奶奶.flac"
+ ],
+ "w-482": [
+  "tan",
+  "hao3chi1_好吃.flac"
+ ],
+ "w-484": [
+  "tan",
+  "ru2guo3_如果.flac"
+ ],
+ "w-486": [
+  "tan",
+  "ma1ma5_妈妈.flac"
+ ],
+ "w-493": [
+  "tan",
+  "mei4mei5_妹妹.flac"
+ ],
+ "w-496": [
+  "tan",
+  "jie3jie5_姐姐.flac"
+ ],
+ "w-499": [
+  "tan",
+  "gu1gu5_姑姑.flac"
+ ],
+ "w-504": [
+  "tan",
+  "xi2fu4_媳妇.flac"
+ ],
+ "w-507": [
+  "tan",
+  "ji4jie2_季节.flac"
+ ],
+ "w-509": [
+  "tan",
+  "xue2xi2_学习.flac"
+ ],
+ "w-510": [
+  "tan",
+  "xue2xiao4_学校.flac"
+ ],
+ "w-513": [
+  "tan",
+  "xue2sheng5_学生.flac"
+ ],
+ "w-514": [
+  "tan",
+  "hai2zi5_孩子.flac"
+ ],
+ "w-515": [
+  "tan",
+  "ke4qi5_客气.flac"
+ ],
+ "w-518": [
+  "tan",
+  "jia1ting2_家庭.flac"
+ ],
+ "w-519": [
+  "tan",
+  "dui4bu5qi3_对不起.flac"
+ ],
+ "w-525": [
+  "tan",
+  "xiao3hair2_小孩儿.flac"
+ ],
+ "w-527": [
+  "tan",
+  "xiao3shi2_小时.flac"
+ ],
+ "w-530": [
+  "tan",
+  "xiao3peng2you5_小朋友.flac"
+ ],
+ "w-546": [
+  "tan",
+  "sui4yue4_岁月.flac"
+ ],
+ "w-548": [
+  "tan",
+  "gong1ren2_工人.flac"
+ ],
+ "w-549": [
+  "tan",
+  "gong1zuo4_工作.flac"
+ ],
+ "w-552": [
+  "tan",
+  "gong1cheng2shi1_工程师.flac"
+ ],
+ "w-554": [
+  "cong",
+  "qiao3ke4li4_巧克力.flac"
+ ],
+ "w-558": [
+  "tan",
+  "yi3jing5_已经.flac"
+ ],
+ "w-562": [
+  "tan",
+  "bang1mang2_帮忙.flac"
+ ],
+ "w-563": [
+  "tan",
+  "chang2chang2_常常.flac"
+ ],
+ "w-564": [
+  "tan",
+  "gan1jing4_干净.flac"
+ ],
+ "w-567": [
+  "tan",
+  "nian2ling2_年龄.flac"
+ ],
+ "w-572": [
+  "tan",
+  "kai1hui4_开会.flac"
+ ],
+ "w-573": [
+  "tan",
+  "kai1kou3_开口.flac"
+ ],
+ "w-574": [
+  "cong",
+  "kai1che1_开车.flac"
+ ],
+ "w-578": [
+  "tan",
+  "di4di5_弟弟.flac"
+ ],
+ "w-586": [
+  "tan",
+  "huai2yi2_怀疑.flac"
+ ],
+ "w-587": [
+  "tan",
+  "zen3me5_怎么.flac"
+ ],
+ "w-589": [
+  "tan",
+  "lian4ai4_恋爱.flac"
+ ],
+ "w-592": [
+  "tan",
+  "can2kui4_惭愧.flac"
+ ],
+ "w-595": [
+  "tan",
+  "yi4si5_意思.flac"
+ ],
+ "w-596": [
+  "tan",
+  "gan3mao4_感冒.flac"
+ ],
+ "w-597": [
+  "tan",
+  "gan3dong4_感动.flac"
+ ],
+ "w-598": [
+  "tan",
+  "gan3ji1_感激.flac"
+ ],
+ "w-599": [
+  "tan",
+  "gan3jue2_感觉.flac"
+ ],
+ "w-600": [
+  "tan",
+  "gan3xie4_感谢.flac"
+ ],
+ "w-602": [
+  "tan",
+  "cheng2ren2_成人.flac"
+ ],
+ "w-615": [
+  "tan",
+  "wo3men5_我们.flac"
+ ],
+ "w-691": [
+  "tan",
+  "huo4zhe3_或者.flac"
+ ],
+ "w-692": [
+  "tan",
+  "fang2zi5_房子.flac"
+ ],
+ "w-694": [
+  "tan",
+  "shou3tao4_手套.flac"
+ ],
+ "w-696": [
+  "tan",
+  "shou2biao3_手表.flac"
+ ],
+ "w-698": [
+  "tan",
+  "cai2neng2_才能.flac"
+ ],
+ "w-704": [
+  "cong",
+  "da3dian4hua4_打电话.flac"
+ ],
+ "w-706": [
+  "tan",
+  "da3zhen1_打针.flac"
+ ],
+ "w-713": [
+  "tan",
+  "hu4shi5_护士.flac"
+ ],
+ "w-715": [
+  "tan",
+  "bao4zhi3_报纸.flac"
+ ],
+ "w-719": [
+  "tan",
+  "mo2tuo1che1_摩托车.flac"
+ ],
+ "w-723": [
+  "tan",
+  "fang4xue2_放学.flac"
+ ],
+ "w-724": [
+  "tan",
+  "jiao4shou4_教授.flac"
+ ],
+ "w-726": [
+  "tan",
+  "zheng3qi2_整齐.flac"
+ ],
+ "w-732": [
+  "tan",
+  "fang1bian4_方便.flac"
+ ],
+ "w-734": [
+  "tan",
+  "ri4yuan2_日元.flac"
+ ],
+ "w-739": [
+  "tan",
+  "shi2hou5_时候.flac"
+ ],
+ "w-740": [
+  "tan",
+  "shi2jian1_时间.flac"
+ ],
+ "w-741": [
+  "tan",
+  "ang2gui4_昂贵.flac"
+ ],
+ "w-742": [
+  "tan",
+  "ming2xin4pian4_明信片.flac"
+ ],
+ "w-743": [
+  "tan",
+  "ming2tian1_明天.flac"
+ ],
+ "w-751": [
+  "tan",
+  "xing1xing5_星星.flac"
+ ],
+ "w-752": [
+  "tan",
+  "xing1qi1_星期.flac"
+ ],
+ "w-753": [
+  "cong",
+  "xing1qi1yi1_星期一.flac"
+ ],
+ "w-754": [
+  "cong",
+  "xing1qi1san1_星期三.flac"
+ ],
+ "w-755": [
+  "cong",
+  "xing1qi1er4_星期二.flac"
+ ],
+ "w-756": [
+  "cong",
+  "xing1qi1wu3_星期五.flac"
+ ],
+ "w-758": [
+  "cong",
+  "xing1qi1liu4_星期六.flac"
+ ],
+ "w-760": [
+  "cong",
+  "xing1qi1si4_星期四.flac"
+ ],
+ "w-761": [
+  "cong",
+  "xing1qi1tian1_星期天.flac"
+ ],
+ "w-762": [
+  "tan",
+  "xing1qi1ri4_星期日.flac"
+ ],
+ "w-763": [
+  "tan",
+  "chun1jie2_春节.flac"
+ ],
+ "w-764": [
+  "tan",
+  "zuo2tian1_昨天.flac"
+ ],
+ "w-773": [
+  "tan",
+  "wan3shang5_晚上.flac"
+ ],
+ "w-780": [
+  "tan",
+  "peng2you5_朋友.flac"
+ ],
+ "w-781": [
+  "tan",
+  "fu2wu4yuan2_服务员.flac"
+ ],
+ "w-786": [
+  "tan",
+  "mu4tou5_木头.flac"
+ ],
+ "w-791": [
+  "tan",
+  "ji1chang3_机场.flac"
+ ],
+ "w-800": [
+  "tan",
+  "bei1zi5_杯子.flac"
+ ],
+ "w-803": [
+  "tan",
+  "zhen3tou5_枕头.flac"
+ ],
+ "w-804": [
+  "cong",
+  "guo3zhi1_果汁.flac"
+ ],
+ "w-808": [
+  "tan",
+  "gui4zi5_柜子.flac"
+ ],
+ "w-812": [
+  "tan",
+  "yang4zi5_样子.flac"
+ ],
+ "w-814": [
+  "tan",
+  "zhuo1zi5_桌子.flac"
+ ],
+ "w-821": [
+  "tan",
+  "yi3zi5_椅子.flac"
+ ],
+ "w-833": [
+  "tan",
+  "zheng4zai4_正在.flac"
+ ],
+ "w-838": [
+  "tan",
+  "bi4ye4_毕业.flac"
+ ],
+ "w-841": [
+  "tan",
+  "qi4hou4_气候.flac"
+ ],
+ "w-844": [
+  "tan",
+  "shui2guo3_水果.flac"
+ ],
+ "w-846": [
+  "tan",
+  "han4zi4_汉字.flac"
+ ],
+ "w-848": [
+  "tan",
+  "han4yu3_汉语.flac"
+ ],
+ "w-851": [
+  "tan",
+  "sha1fa1_沙发.flac"
+ ],
+ "w-853": [
+  "tan",
+  "mei2guan1xi5_没关系.flac"
+ ],
+ "w-855": [
+  "tan",
+  "mei2you3_没有.flac"
+ ],
+ "w-859": [
+  "tan",
+  "fa3yuan4_法院.flac"
+ ],
+ "w-863": [
+  "tan",
+  "xi2zao3_洗澡.flac"
+ ],
+ "w-866": [
+  "tan",
+  "tao2tai4_淘汰.flac"
+ ],
+ "w-867": [
+  "tan",
+  "wen1du4_温度.flac"
+ ],
+ "w-868": [
+  "tan",
+  "gang3bi4_港币.flac"
+ ],
+ "w-869": [
+  "tan",
+  "you2yong3_游泳.flac"
+ ],
+ "w-870": [
+  "tan",
+  "you2yong3chi2_游泳池.flac"
+ ],
+ "w-873": [
+  "tan",
+  "shi1run4_湿润.flac"
+ ],
+ "w-874": [
+  "tan",
+  "piao4liang5_漂亮.flac"
+ ],
+ "w-880": [
+  "tan",
+  "huo3che1_火车.flac"
+ ],
+ "w-885": [
+  "tan",
+  "zhao4pian4_照片.flac"
+ ],
+ "w-887": [
+  "tan",
+  "xiong2mao1_熊猫.flac"
+ ],
+ "w-889": [
+  "tan",
+  "ye2ye5_爷爷.flac"
+ ],
+ "w-890": [
+  "tan",
+  "ba4ba5_爸爸.flac"
+ ],
+ "w-897": [
+  "tan",
+  "niu2nai3_牛奶.flac"
+ ],
+ "w-908": [
+  "tan",
+  "wanr2_玩儿.flac"
+ ],
+ "w-909": [
+  "tan",
+  "xian4zai4_现在.flac"
+ ],
+ "w-913": [
+  "tan",
+  "ban1zhang3_班长.flac"
+ ],
+ "w-915": [
+  "tan",
+  "sheng1qi4_生气.flac"
+ ],
+ "w-916": [
+  "tan",
+  "sheng1bing4_生病.flac"
+ ],
+ "w-918": [
+  "tan",
+  "dian4ying3_电影.flac"
+ ],
+ "w-919": [
+  "tan",
+  "dian4chi2_电池.flac"
+ ],
+ "w-920": [
+  "tan",
+  "dian4deng1_电灯.flac"
+ ],
+ "w-921": [
+  "tan",
+  "dian4nao3_电脑.flac"
+ ],
+ "w-922": [
+  "tan",
+  "dian4shi4_电视.flac"
+ ],
+ "w-923": [
+  "tan",
+  "dian4hua4_电话.flac"
+ ],
+ "w-926": [
+  "tan",
+  "yi2wen4_疑问.flac"
+ ],
+ "w-935": [
+  "tan",
+  "pan2zi5_盘子.flac"
+ ],
+ "w-937": [
+  "tan",
+  "mu4di5_目的.flac"
+ ],
+ "w-945": [
+  "cong",
+  "zhen1de5_真的.flac"
+ ],
+ "w-948": [
+  "tan",
+  "yan3jing4_眼镜.flac"
+ ],
+ "w-949": [
+  "tan",
+  "zhao2ji2_着急.flac"
+ ],
+ "w-952": [
+  "tan",
+  "shui4jiao4_睡觉.flac"
+ ],
+ "w-954": [
+  "tan",
+  "shi2tou5_石头.flac"
+ ],
+ "w-957": [
+  "tan",
+  "yan2jiu1suo3_研究所.flac"
+ ],
+ "w-958": [
+  "tan",
+  "yan2jiu1sheng1_研究生.flac"
+ ],
+ "w-963": [
+  "tan",
+  "mi4shu1_秘书.flac"
+ ],
+ "w-965": [
+  "tan",
+  "tu1ran2_突然.flac"
+ ],
+ "w-973": [
+  "tan",
+  "fu2hao4_符号.flac"
+ ],
+ "w-977": [
+  "tan",
+  "lan2qiu2_篮球.flac"
+ ],
+ "w-979": [
+  "tan",
+  "mi3fan4_米饭.flac"
+ ],
+ "w-983": [
+  "tan",
+  "zhong1yu2_终于.flac"
+ ],
+ "w-988": [
+  "tan",
+  "wei2sheng1su4_维生素.flac"
+ ],
+ "w-991": [
+  "tan",
+  "mei3li4_美丽.flac"
+ ],
+ "w-992": [
+  "tan",
+  "mei3yuan2_美元.flac"
+ ],
+ "w-993": [
+  "tan",
+  "mei3guo2_美国.flac"
+ ],
+ "w-994": [
+  "tan",
+  "mei2hao3_美好.flac"
+ ],
+ "w-996": [
+  "tan",
+  "lao3ren2_老人.flac"
+ ],
+ "w-997": [
+  "tan",
+  "lao3ren5jia5_老人家.flac"
+ ],
+ "w-999": [
+  "tan",
+  "lao3po5_老婆.flac"
+ ],
+ "w-1000": [
+  "tan",
+  "lao3shi1_老师.flac"
+ ],
+ "w-1006": [
+  "tan",
+  "kao3shi4_考试.flac"
+ ],
+ "w-1007": [
+  "tan",
+  "cong1ming5_聪明.flac"
+ ],
+ "w-1010": [
+  "tan",
+  "nao3dai5_脑袋.flac"
+ ],
+ "w-1013": [
+  "tan",
+  "zi4ji3_自己.flac"
+ ],
+ "w-1014": [
+  "tan",
+  "jiu4mu5_舅母.flac"
+ ],
+ "w-1016": [
+  "tan",
+  "jiu4jiu5_舅舅.flac"
+ ],
+ "w-1017": [
+  "tan",
+  "she2tou5_舌头.flac"
+ ],
+ "w-1022": [
+  "tan",
+  "ying1bang4_英镑.flac"
+ ],
+ "w-1033": [
+  "tan",
+  "yi1fu5_衣服.flac"
+ ],
+ "w-1034": [
+  "tan",
+  "bu3xi2_补习.flac"
+ ],
+ "w-1035": [
+  "tan",
+  "bu3chong1_补充.flac"
+ ],
+ "w-1036": [
+  "tan",
+  "biao2yan3_表演.flac"
+ ],
+ "w-1037": [
+  "tan",
+  "biao3xian4_表现.flac"
+ ],
+ "w-1038": [
+  "tan",
+  "bei4zi5_被子.flac"
+ ],
+ "w-1039": [
+  "tan",
+  "ku4zi5_裤子.flac"
+ ],
+ "w-1046": [
+  "tan",
+  "jian4mian4_见面.flac"
+ ],
+ "w-1049": [
+  "tan",
+  "ren4zhen1_认真.flac"
+ ],
+ "w-1050": [
+  "tan",
+  "ren4shi5_认识.flac"
+ ],
+ "w-1051": [
+  "tan",
+  "tao3lun4_讨论.flac"
+ ],
+ "w-1053": [
+  "tan",
+  "ci2dian3_词典.flac"
+ ],
+ "w-1060": [
+  "tan",
+  "qing3wen4_请问.flac"
+ ],
+ "w-1068": [
+  "tan",
+  "tiao2pi2_调皮.flac"
+ ],
+ "w-1071": [
+  "tan",
+  "xie4xie5_谢谢.flac"
+ ],
+ "w-1077": [
+  "tan",
+  "du3bo2_赌博.flac"
+ ],
+ "w-1085": [
+  "tan",
+  "zu2qiu2_足球.flac"
+ ],
+ "w-1087": [
+  "tan",
+  "tiao4wu3_跳舞.flac"
+ ],
+ "w-1089": [
+  "tan",
+  "shen1ti3_身体.flac"
+ ],
+ "w-1090": [
+  "tan",
+  "che1zhan4_车站.flac"
+ ],
+ "w-1091": [
+  "tan",
+  "lun2chuan2_轮船.flac"
+ ],
+ "w-1093": [
+  "tan",
+  "yun4dong4_运动.flac"
+ ],
+ "w-1094": [
+  "tan",
+  "yun4xing2_运行.flac"
+ ],
+ "w-1106": [
+  "cong",
+  "zhe4shi4shen2me5_这是什么？.flac"
+ ],
+ "w-1113": [
+  "tan",
+  "lian2xu4ju4_连续剧.flac"
+ ],
+ "w-1115": [
+  "tan",
+  "tou4ming2_透明.flac"
+ ],
+ "w-1126": [
+  "tan",
+  "you2ju2_邮局.flac"
+ ],
+ "w-1127": [
+  "tan",
+  "jiu3dian4_酒店.flac"
+ ],
+ "w-1129": [
+  "tan",
+  "li3tou5_里头.flac"
+ ],
+ "w-1141": [
+  "tan",
+  "yin2hang2_银行.flac"
+ ],
+ "w-1152": [
+  "tan",
+  "dui4zhang3_队长.flac"
+ ],
+ "w-1162": [
+  "tan",
+  "a1yi2_阿姨.flac"
+ ],
+ "w-1165": [
+  "tan",
+  "yu2san3_雨伞.flac"
+ ],
+ "w-1170": [
+  "tan",
+  "mian4bao1_面包.flac"
+ ],
+ "w-1176": [
+  "tan",
+  "shun4li4_顺利.flac"
+ ],
+ "w-1178": [
+  "tan",
+  "fei1ji1_飞机.flac"
+ ],
+ "w-1179": [
+  "tan",
+  "shi2tang2_食堂.flac"
+ ],
+ "w-1180": [
+  "tan",
+  "can1ting1_餐厅.flac"
+ ],
+ "w-1181": [
+  "tan",
+  "fan4dian4_饭店.flac"
+ ],
+ "w-1182": [
+  "tan",
+  "fan4guan3_饭馆.flac"
+ ],
+ "w-1184": [
+  "tan",
+  "jiao3zi5_饺子.flac"
+ ],
+ "w-1190": [
+  "tan",
+  "xiang1jiao1_香蕉.flac"
+ ],
+ "w-1200": [
+  "tan",
+  "ji1dan4_鸡蛋.flac"
+ ],
+ "me5": [
+  "tan",
+  "shen2me5_什么.flac (final syllable only)"
+ ]
+}
