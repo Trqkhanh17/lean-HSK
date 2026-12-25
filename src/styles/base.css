@@ -1,0 +1,115 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  font:
+    15px/1.55 "Manrope Variable",
+    sans-serif;
+  color: #203933;
+  background: #f7f8f4;
+  --ink: #163f34;
+  --green: #177054;
+  --muted: #687b72;
+  --border: #e0e6dd;
+  --light: #e1f0e6;
+  --gap: 24px;
+  --rail: 228px;
+}
+body {
+  min-width: 320px;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+button,
+.primary,
+summary,
+select {
+  cursor: pointer;
+}
+button,
+.primary,
+.ghost,
+.heading,
+.actions,
+.tools,
+.word,
+.upcoming,
+header,
+.search,
+.settings label,
+.tabs,
+.listen {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+button {
+  border: 0;
+  background: none;
+  padding: 0;
+  justify-content: center;
+  text-align: inherit;
+  font-weight: 650;
+  transition:
+    background 0.16s,
+    color 0.16s;
+}
+button:hover,
+a {
+  color: var(--green);
+}
+button:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #dfa453;
+  outline-offset: 2px;
+}
+button:disabled {
+  cursor: default;
+}
+svg:not(.land) {
+  width: 20px;
+  height: 20px;
+  stroke-width: 1.8;
+  flex-shrink: 0;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1 {
+  font-size: 32px;
+  line-height: 1.25;
+  letter-spacing: -1.3px;
+  margin: 29px 0 23px;
+  font-weight: 800;
+}
+h2 {
+  font-size: 22px;
+  letter-spacing: -0.6px;
+}
+h3 {
+  font-size: 18px;
+  letter-spacing: -0.4px;
+}
+small {
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--muted);
+}
+p {
+  margin: 8px 0;
+  line-height: 1.7;
+}
+b {
+  color: #af5426;
+  font-weight: 700;
+}
+strong {
+  font-weight: 750;
+}

@@ -6,8 +6,8 @@ import {
   renameSync,
 } from "node:fs";
 import { createHash } from "node:crypto";
-import { isSentence } from "../src/sound.js";
-const { rows } = JSON.parse(readFileSync("src/course.json"));
+import { isSentence } from "../src/audio/catalog.js";
+const { rows } = JSON.parse(readFileSync("src/data/course.json"));
 const lines = [
   ...new Set([
     ...rows.filter((w) => isSentence(w.zh, w.type)).map((w) => w.zh),
@@ -15,7 +15,7 @@ const lines = [
   ]),
 ];
 const dir = "public/audio/xiaoxiao/";
-const manifest = "src/xiaoxiao.json";
+const manifest = "src/data/xiaoxiao.json";
 const name = (text) =>
   createHash("sha256").update(text).digest("hex").slice(0, 24) + ".mp3";
 const missing = lines.filter((t) => !existsSync(dir + name(t)));

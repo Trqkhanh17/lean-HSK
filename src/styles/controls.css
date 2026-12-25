@@ -1,0 +1,116 @@
+.primary,
+.ghost,
+.listen {
+  border-radius: 12px;
+  padding: 12px 19px;
+  font-weight: 750;
+  justify-content: center;
+}
+.primary {
+  background: var(--ink);
+  color: white;
+}
+.primary:hover {
+  background: var(--green);
+  color: white;
+}
+.hero .primary {
+  margin-top: 25px;
+  gap: 18px;
+  padding: 14px 22px;
+}
+.ghost,
+.listen {
+  background: #ebf4ed;
+  color: var(--green);
+}
+.ghost:hover,
+.listen:hover {
+  background: #daebdf;
+}
+.heading {
+  justify-content: space-between;
+}
+.col > .heading {
+  margin-top: 10px;
+}
+.heading > button:not(.icon) {
+  color: var(--green);
+  font-size: 14px;
+  gap: 3px;
+}
+.padded {
+  padding: 23px;
+}
+.lesson {
+  width: 100%;
+  justify-content: flex-start;
+  padding: 16px 22px;
+  gap: 17px;
+  text-align: left;
+}
+.lesson + .lesson {
+  border-top: 1px solid #edf0ec;
+}
+.lesson b {
+  font:
+    26px/50px "KaiTi",
+    serif;
+  background: #e1efe6;
+  color: #256c52;
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.lesson:nth-child(4n + 2) b {
+  background: #fcebdc;
+  color: #af582b;
+}
+.lesson:nth-child(4n + 3) b {
+  background: #e5eef9;
+  color: #45668d;
+}
+.lesson:nth-child(4n + 4) b {
+  background: #efebfa;
+  color: #745c9d;
+}
+.lesson strong {
+  display: block;
+  font-size: 16px;
+}
+.measure {
+  margin-left: auto;
+  width: 21%;
+  min-width: 80px;
+  text-align: right;
+}
+.lesson > svg {
+  color: #92a098;
+}
+.measure small {
+  font-size: 12px;
+}
+progress {
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border: none;
+  border-radius: 8px;
+  display: block;
+  background: #e9eee8;
+  margin: 7px 0 3px;
+  overflow: hidden;
+}
+progress::-webkit-progress-bar {
+  background: #e9eee8;
+}
+progress::-webkit-progress-value {
+  background: #309568;
+  border-radius: 8px;
+}
+progress::-moz-progress-bar {
+  background: #309568;
+}

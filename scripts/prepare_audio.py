@@ -14,7 +14,7 @@ import soundfile as sf
 cache = Path(sys.argv[1] if len(sys.argv) > 1 else ".local")
 out = Path("public/audio")
 out.mkdir(parents=True, exist_ok=True)
-data = json.loads(Path("src/course.json").read_text("utf8"))
+data = json.loads(Path("src/data/course.json").read_text("utf8"))
 pinyin = zipfile.ZipFile(cache / "pinyin.zip")
 pack = zipfile.ZipFile(cache / "mandarin.zip")
 base = {Path(x).stem: x for x in pinyin.namelist() if x.endswith(".mp3")}
@@ -117,7 +117,7 @@ licenses["me5"]=["tan","shen2me5_什么.flac (final syllable only)"]
 def write_index():
     index = {"words":clips, "chars":{c:p for c,p in pins.items() if p in licenses},
              "syllables":sorted(k for k in licenses if not k.startswith("w-"))}
-    Path("src/recordings.json").write_text(json.dumps(index,ensure_ascii=False),"utf8")
+    Path("src/data/recordings.json").write_text(json.dumps(index,ensure_ascii=False),"utf8")
     (out/"sources.json").write_text(json.dumps(licenses,ensure_ascii=False,indent=1),"utf8")
     print("clips",len(licenses),"words",len(clips),"characters",len(chars & index["chars"].keys()),"missing",chars-index["chars"].keys())
 write_index()

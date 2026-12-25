@@ -1,0 +1,74 @@
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2.12fr) minmax(300px, 1fr);
+  gap: var(--gap);
+}
+.col {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.right {
+  gap: var(--gap);
+}
+.panel,
+.hero {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  box-shadow: 0 3px 6px #1f402303;
+  overflow: hidden;
+}
+.hero {
+  background: #e5efde;
+  position: relative;
+  min-height: 270px;
+  display: flex;
+  align-items: center;
+  isolation: isolate;
+  border: none;
+}
+.land {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  z-index: -1;
+}
+.heroText {
+  padding: 32px 5%;
+  width: 65%;
+  color: #113d32;
+}
+.heroText small {
+  color: #336954;
+  letter-spacing: 1.7px;
+  font-size: 12px;
+  font-weight: 800;
+}
+.hero h2 {
+  font-size: clamp(29px, 2.8vw, 45px);
+  line-height: 1.18;
+  letter-spacing: -1.3px;
+  margin: 10px 0;
+}
+.hero p {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #33594b;
+  font-size: 14px;
+  font-weight: 650;
+  flex-wrap: wrap;
+}
+.hero p svg {
+  width: 17px;
+}
+.hero i {
+  width: 4px;
+  height: 4px;
+  background: #799181;
+  border-radius: 50%;
+  margin: 0 3px;
+}

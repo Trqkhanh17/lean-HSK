@@ -1,0 +1,112 @@
+aside {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: var(--rail);
+  background: #fff;
+  border-right: 1px solid var(--border);
+  padding: 31px 18px;
+  display: flex;
+  flex-direction: column;
+  z-index: 5;
+}
+.brand {
+  font-size: 25px;
+  font-weight: 850;
+  letter-spacing: -1px;
+  justify-content: flex-start;
+  margin-left: 10px;
+  margin-bottom: 45px;
+}
+.brand b {
+  background: var(--ink);
+  color: #fff;
+  border-radius: 12px;
+  font:
+    27px/41px "KaiTi",
+    serif;
+  width: 41px;
+  text-align: center;
+}
+.brand span {
+  font-size: 11px;
+  letter-spacing: 0;
+  background: #f1eee2;
+  color: #88652f;
+  border-radius: 6px;
+  padding: 3px 6px;
+}
+nav {
+  display: grid;
+  gap: 8px;
+}
+nav button {
+  justify-content: flex-start;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  color: #56685f;
+  font-weight: 650;
+}
+nav button:hover,
+.lesson:hover,
+.icon:hover,
+.options button:hover {
+  background: #f3f7f1;
+}
+.selected,
+nav .selected:hover {
+  background: var(--light);
+  color: #126346;
+  font-weight: 800;
+}
+em {
+  font-style: normal;
+  background: #fff;
+  border-radius: 50px;
+  padding: 0 6px;
+  margin-left: auto;
+}
+.sideFoot {
+  margin-top: auto;
+  padding: 17px;
+  background: #f4f7f0;
+  border-radius: 15px;
+  display: grid;
+  gap: 5px;
+}
+main {
+  margin-left: var(--rail);
+  padding: 0 clamp(22px, 3.7vw, 70px) 70px;
+  max-width: 1540px;
+}
+header {
+  justify-content: space-between;
+  height: 84px;
+  border-bottom: 1px solid var(--border);
+}
+.search {
+  background: #fff;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  padding: 10px 16px;
+  border-radius: 13px;
+  width: min(410px, 55%);
+  font-size: 14px;
+}
+.search:focus-within {
+  border-color: var(--green);
+}
+input[type="search"] {
+  border: 0;
+  outline: 0;
+  min-width: 0;
+  width: 100%;
+  background: none;
+}
+.date {
+  color: #526860;
+  font-size: 14px;
+}
+.date:first-letter {
+  text-transform: uppercase;
+}

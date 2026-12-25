@@ -1,0 +1,178 @@
+@media (max-width: 1100px) {
+  :root {
+    --rail: 182px;
+    --gap: 16px;
+  }
+  aside {
+    padding: 24px 10px;
+  }
+  .brand {
+    margin-left: 3px;
+    font-size: 21px;
+    gap: 7px;
+  }
+  .padded {
+    padding: 17px;
+  }
+  .heroText {
+    width: 74%;
+  }
+  .grid {
+    grid-template-columns: minmax(0, 1fr) 280px;
+  }
+  .lesson {
+    padding: 15px;
+    gap: 10px;
+  }
+}
+@media (max-width: 900px) {
+  aside {
+    inset: auto 0 0 0;
+    width: 100%;
+    padding: 6px 4px calc(6px + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--border);
+  }
+  nav {
+    display: flex;
+    justify-content: space-around;
+    gap: 2px;
+  }
+  nav button {
+    font-size: 12px;
+    padding: 8px 2px;
+    flex: 1;
+    flex-direction: column;
+    gap: 4px;
+  }
+  nav em,
+  .sideFoot,
+  .brand {
+    display: none;
+  }
+  main {
+    margin: 0;
+    padding: 0 18px 110px;
+  }
+  header {
+    height: 70px;
+  }
+  .toast {
+    bottom: 90px;
+    min-width: 220px;
+  }
+  .hero {
+    min-height: 230px;
+  }
+}
+@media (max-width: 730px) {
+  .grid {
+    display: flex;
+    flex-direction: column;
+  }
+  .date {
+    display: none;
+  }
+  .search {
+    width: 100%;
+  }
+  h1 {
+    font-size: 27px;
+    margin: 18px 0;
+  }
+  .hero {
+    min-height: 218px;
+  }
+  .heroText {
+    width: 78%;
+    padding: 22px 16px;
+  }
+  .heroText h2 {
+    font-size: 26px;
+    max-width: 80%;
+  }
+  .heroText p {
+    font-size: 12px;
+    gap: 4px;
+  }
+  .hero .primary {
+    padding: 11px 14px;
+    font-size: 14px;
+    margin-top: 16px;
+  }
+  .land {
+    width: 120%;
+    left: -14%;
+    top: 15%;
+    height: 85%;
+    mask-image: linear-gradient(transparent, #000 17%);
+  }
+  .hero:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+      90deg,
+      #e5efde 15%,
+      #e5efdedb 37%,
+      transparent 72%
+    );
+  }
+  .col {
+    gap: 12px;
+  }
+  .lesson {
+    padding: 13px 10px;
+  }
+  .lesson strong {
+    font-size: 14px;
+  }
+  .lesson b {
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+  }
+  .measure {
+    min-width: 52px;
+  }
+  .lesson > svg {
+    display: none;
+  }
+  .heading h2 {
+    font-size: 19px;
+  }
+  .padded {
+    padding: 16px;
+  }
+  .options button {
+    font-size: 21px;
+    padding: 10px;
+  }
+  .practice .heading small {
+    max-width: 55%;
+  }
+  .settings label {
+    flex-wrap: wrap;
+  }
+  .tabs {
+    gap: 5px;
+  }
+  .tabs button {
+    padding: 8px;
+  }
+  .tools {
+    font-size: 13px;
+  }
+  .tools .primary {
+    padding: 10px;
+  }
+  .practice .long {
+    font-size: 27px;
+  }
+  .actions button {
+    padding: 10px;
+  }
+  .practice .big:not(.long) {
+    font-size: 44px;
+  }
+}

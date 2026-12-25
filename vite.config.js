@@ -3,6 +3,14 @@ import react from "@vitejs/plugin-react";
 import fs from "node:fs";
 export default defineConfig({
   base: "./",
+  // Tách dữ liệu bài học để trình duyệt có thể dùng lại khi chỉ đổi giao diện.
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks: { course: ["./src/data/course.json"] },
+      },
+    },
+  },
   plugins: [
     react(),
     {

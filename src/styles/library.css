@@ -1,0 +1,89 @@
+.tabs,
+.actions,
+.tools,
+.upcoming {
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+.tabs button,
+.back {
+  color: #53675b;
+  font-size: 14px;
+  padding: 10px 15px;
+  border-radius: 10px;
+}
+.tabs .selected {
+  color: var(--green);
+}
+.back {
+  margin: 18px 0 0;
+  padding-left: 0;
+}
+.tip {
+  padding: 19px 22px;
+  background: #e7f0e5;
+  border-radius: 16px;
+  margin: 15px 0;
+}
+.tip b {
+  color: #205a42;
+}
+.source {
+  padding: 14px;
+  background: white;
+  border-radius: 12px;
+}
+.source details {
+  max-height: 440px;
+  overflow: auto;
+}
+.source img {
+  max-width: 100%;
+  display: block;
+  max-height: 550px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(295px, 100%), 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.cards .panel {
+  max-width: 680px;
+}
+.word {
+  justify-content: space-between;
+  font-size: 28px;
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+.tools small,
+.upcoming small:last-child {
+  margin-left: auto;
+}
+.tools label {
+  cursor: pointer;
+}
+.upcoming {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 14px;
+}
+.upcoming span {
+  font-size: 23px;
+}
+.toast {
+  position: fixed;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--ink);
+  padding: 10px 20px;
+  color: white;
+  border-radius: 30px;
+  box-shadow: 0 4px 24px #0002;
+  z-index: 10;
+}
+.toast:hover {
+  background: var(--green);
+  color: white;
+}

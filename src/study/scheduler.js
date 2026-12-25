@@ -1,4 +1,5 @@
 export const intervals = [1, 3, 7, 14, 30, 60];
+
 export function day(date = new Date()) {
   return (
     Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()) / 86400000
@@ -10,16 +11,17 @@ export const dateText = (d) =>
     month: "numeric",
     timeZone: "UTC",
   });
-export const key = (w) => w.zh.replace(/[，。！？!?\s]/g, "");
+export const key = (card) => card.zh.replace(/[，。！？!?\s]/g, "");
 export const norm = (s) =>
   s
     .toLowerCase()
     .normalize("NFD")
     .replace(/[\u0300-\u036f\s]/g, "")
     .replaceAll("đ", "d");
+
 export function unique(words) {
   let seen = new Set();
-  return words.filter((w) => !seen.has(key(w)) && seen.add(key(w)));
+  return words.filter((card) => !seen.has(key(card)) && seen.add(key(card)));
 }
 export const initial = {
   cards: {},
@@ -30,21 +32,28 @@ export const initial = {
   voice: "auto",
   round: null,
 };
-export const due = (b, rows, t) =>
-  Object.values(b.cards)
-    .filter((x) => x.next <= t)
+export const due = (book, rows, today) =>
+  Object.values(book.cards)
+    .filter((x) => x.next <= today)
     .sort((a, c) => a.next - c.next || Number(!!c.miss) - Number(!!a.miss))
     .map((x) => rows[x.id]);
-export function plan(b, course, rows, t) {
-  const review = due(b, rows, t).slice(0, b.size);
-  const count = Object.values(b.cards).filter((x) => x.first === t).length;
-  const fresh = course.filter((w) => !b.cards[key(w)]);
+
+export function plan(book, course, rows, today) {
+  const review = due(book, rows, today).slice(0, book.size);
+  const count = Object.values(book.cards).filter(
+    (x) => x.first === today,
+  ).length;
+  const fresh = course.filter((card) => !book.cards[key(card)]);
   return review.concat(
     fresh
-      .filter((w) => w.unit === fresh[0].unit)
-      .slice(0, Math.max(0, Math.min(b.size - count, b.size - review.length))),
+      .filter((card) => card.unit === fresh[0].unit)
+      .slice(
+        0,
+        Math.max(0, Math.min(book.size - count, book.size - review.length)),
+      ),
   );
 }
+
 export function shuffle(a) {
   a = [...a];
   for (let i = a.length - 1; i > 0; i--) {
@@ -53,52 +62,66 @@ export function shuffle(a) {
   }
   return a;
 }
-export function session(b, words, title, canListen = () => true) {
-  const ids = unique(words).map((w) => w.id),
-    fresh = words.filter((w) => !b.cards[key(w)]).map((w) => w.id);
+
+export function session(book, words, title, canListen = () => true) {
+  const ids = unique(words).map((card) => card.id);
+  const fresh = words
+    .filter((card) => !book.cards[key(card)])
+    .map((card) => card.id);
   const queue = [
     ...ids.filter((i) => !fresh.includes(i)).map((i) => [i, "review"]),
     ...fresh.map((i) => [i, "learn"]),
-    ...shuffle(unique(words).filter(canListen)).map((w) => [w.id, "listen"]),
+    ...shuffle(unique(words).filter(canListen)).map((card) => [
+      card.id,
+      "listen",
+    ]),
     ...shuffle(fresh).map((i) => [i, "recall"]),
   ];
   return { ids, title, queue, done: 0, miss: [] };
 }
-export function step(b, rows, ok, t) {
-  const r = b.round,
-    [[id, k], ...queue] = r.queue;
-  const miss = Array.from(new Set(ok === false ? [...r.miss, id] : r.miss));
-  if (!queue.length && k !== "retry")
+// Chỉ cập nhật lịch ôn khi đã làm xong cả các thẻ cần thử lại.
+
+export function step(book, rows, ok, today) {
+  const round = book.round;
+  const [[id, stage], ...queue] = round.queue;
+  const miss = Array.from(
+    new Set(ok === false ? [...round.miss, id] : round.miss),
+  );
+  if (!queue.length && stage !== "retry")
     queue.push(...miss.map((i) => [i, "retry"]));
   if (queue.length)
-    return { ...b, round: { ...r, miss, queue, done: r.done + 1 } };
-  const cards = { ...b.cards };
-  for (const i of r.ids) {
-    const name = key(rows[i]),
-      old = cards[name],
-      wrong = miss.includes(i);
+    return { ...book, round: { ...round, miss, queue, done: round.done + 1 } };
+  const cards = { ...book.cards };
+  for (const i of round.ids) {
+    const name = key(rows[i]);
+    const old = cards[name];
+    const wrong = miss.includes(i);
     const level =
       wrong || !old ? 0 : Math.min(intervals.length - 1, old.level + 1);
     cards[name] =
-      old && !wrong && old.next > t
-        ? { ...old, last: t }
+      old && !wrong && old.next > today
+        ? { ...old, last: today }
         : {
             id: i,
-            first: old?.first ?? t,
+            first: old?.first ?? today,
             level,
-            last: t,
-            next: t + intervals[level],
+            last: today,
+            next: today + intervals[level],
             miss: wrong,
           };
   }
   return {
-    ...b,
+    ...book,
     cards,
     round: null,
-    summary: { ids: r.ids, miss },
-    activity: { ...b.activity, [t]: (b.activity[t] || 0) + r.ids.length },
+    summary: { ids: round.ids, miss },
+    activity: {
+      ...book.activity,
+      [today]: (book.activity[today] || 0) + round.ids.length,
+    },
   };
 }
+
 export function restore(data, rows) {
   if (
     !data ||
@@ -117,19 +140,19 @@ export function restore(data, rows) {
       throw Error();
     cards[key(rows[v.id])] = v;
   }
-  const r = data.round;
+  const round = data.round;
   if (
-    r &&
-    (!r.ids.every(valid) ||
-      !r.queue.length ||
-      !r.queue.every(
-        ([i, k]) =>
+    round &&
+    (!round.ids.every(valid) ||
+      !round.queue.length ||
+      !round.queue.every(
+        ([i, stage]) =>
           valid(i) &&
-          ["learn", "listen", "review", "retry", "recall"].includes(k),
+          ["learn", "listen", "review", "retry", "recall"].includes(stage),
       ) ||
-      !r.miss.every(valid) ||
-      typeof r.title !== "string" ||
-      !Number.isInteger(r.done))
+      !round.miss.every(valid) ||
+      typeof round.title !== "string" ||
+      !Number.isInteger(round.done))
   )
     throw Error();
   return {
@@ -137,7 +160,7 @@ export function restore(data, rows) {
     cards,
     stars: data.stars.filter(valid),
     size: data.size,
-    round: r || null,
+    round: round || null,
     activity: data.activity || {},
     rate: [0.7, 0.85, 1].includes(data.rate) ? data.rate : 1,
     voice: ["auto", "recorded", "youdao", "browser", "local"].includes(

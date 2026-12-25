@@ -1,0 +1,74 @@
+.practice,
+.settings {
+  max-width: 790px;
+  margin: 26px auto;
+  text-align: center;
+}
+.practice progress {
+  margin: 20px 0;
+}
+.practice .big {
+  font-size: clamp(60px, 7vw, 90px);
+  line-height: 1.4;
+}
+.practice .long {
+  font-size: 36px;
+}
+.practice .listen,
+.practice > .panel > .back {
+  margin: 14px auto;
+}
+.practice h3 {
+  color: #ab5023;
+  margin: 10px;
+}
+.practice .tip {
+  max-width: 540px;
+  margin: 15px auto;
+}
+.practice .tip .listen {
+  margin: 0;
+}
+.practice .word {
+  font-size: 23px;
+}
+.actions {
+  justify-content: center;
+}
+.options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.options button {
+  border: 1px solid var(--border);
+  padding: 18px;
+  border-radius: 12px;
+  font-size: 26px;
+}
+.options .correct {
+  background: #d8f5da;
+  color: #115e38;
+}
+.options .wrong {
+  background: #fce0d3;
+  color: #99412b;
+}
+.settings {
+  margin: 0;
+  text-align: left;
+}
+.settings label {
+  justify-content: space-between;
+  margin: 15px 0;
+}
+.settings select {
+  border: 1px solid var(--border);
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+}
+.settings p {
+  color: var(--muted);
+  margin: 16px 0;
+}

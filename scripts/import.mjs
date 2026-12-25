@@ -8,7 +8,7 @@ const html = fs.readFileSync(path.join(root, "Hoc-HSK.html"), "utf8");
 const [, legacy, raw, files, ids] = JSON.parse(
   html.split("I]=")[1].split(",$=x")[0],
 );
-const { rows } = JSON.parse(fs.readFileSync("src/course.json", "utf8"));
+const { rows } = JSON.parse(fs.readFileSync("src/data/course.json", "utf8"));
 fs.mkdirSync(".local", { recursive: true });
 files.forEach((file, i) => {
   if (path.basename(file) !== file || !/[.](jpg|pptx|docx)$/i.test(file))
