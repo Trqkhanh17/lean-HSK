@@ -3334,5 +3334,361 @@
  "me5": [
   "tan",
   "shen2me5_什么.flac (final syllable only)"
+ ],
+ "ai3": [
+  "pinyin",
+  "ai3.mp3"
+ ],
+ "an1": [
+  "pinyin",
+  "an1.mp3"
+ ],
+ "an4": [
+  "pinyin",
+  "an4.mp3"
+ ],
+ "bi2": [
+  "pinyin",
+  "bi2.mp3"
+ ],
+ "biao1": [
+  "tan",
+  "biao1_标.flac"
+ ],
+ "cai1": [
+  "pinyin",
+  "cai1.mp3"
+ ],
+ "cha1": [
+  "pinyin",
+  "cha1.mp3"
+ ],
+ "chao2": [
+  "pinyin",
+  "chao2.mp3"
+ ],
+ "cheng1": [
+  "pinyin",
+  "cheng1.mp3"
+ ],
+ "chi3": [
+  "pinyin",
+  "chi3.mp3"
+ ],
+ "chong2": [
+  "pinyin",
+  "chong2.mp3"
+ ],
+ "chu4": [
+  "pinyin",
+  "chu4.mp3"
+ ],
+ "cun2": [
+  "pinyin",
+  "cun2.mp3"
+ ],
+ "cuo4": [
+  "pinyin",
+  "cuo4.mp3"
+ ],
+ "da1": [
+  "pinyin",
+  "da1.mp3"
+ ],
+ "dang1": [
+  "pinyin",
+  "dang1.mp3"
+ ],
+ "dao1": [
+  "pinyin",
+  "dao1.mp3"
+ ],
+ "dao3": [
+  "pinyin",
+  "dao3.mp3"
+ ],
+ "di1": [
+  "pinyin",
+  "di1.mp3"
+ ],
+ "die2": [
+  "pinyin",
+  "die2.mp3"
+ ],
+ "ding3": [
+  "pinyin",
+  "ding3.mp3"
+ ],
+ "ding4": [
+  "pinyin",
+  "ding4.mp3"
+ ],
+ "duan1": [
+  "pinyin",
+  "duan1.mp3"
+ ],
+ "duan3": [
+  "pinyin",
+  "duan3.mp3"
+ ],
+ "fan3": [
+  "pinyin",
+  "fan3.mp3"
+ ],
+ "fou3": [
+  "pinyin",
+  "fou3.mp3"
+ ],
+ "fu3": [
+  "pinyin",
+  "fu3.mp3"
+ ],
+ "guang1": [
+  "pinyin",
+  "guang1.mp3"
+ ],
+ "guang3": [
+  "pinyin",
+  "guang3.mp3"
+ ],
+ "gui1": [
+  "pinyin",
+  "gui1.mp3"
+ ],
+ "hua1": [
+  "pinyin",
+  "hua1.mp3"
+ ],
+ "huang2": [
+  "pinyin",
+  "huang2.mp3"
+ ],
+ "huo2": [
+  "pinyin",
+  "huo2.mp3"
+ ],
+ "jia3": [
+  "pinyin",
+  "jia3.mp3"
+ ],
+ "jiang4": [
+  "pinyin",
+  "jiang4.mp3"
+ ],
+ "jin4": [
+  "pinyin",
+  "jin4.mp3"
+ ],
+ "kong1": [
+  "pinyin",
+  "kong1.mp3"
+ ],
+ "kuang4": [
+  "pinyin",
+  "kuang4.mp3"
+ ],
+ "lang3": [
+  "pinyin",
+  "lang3.mp3"
+ ],
+ "lie4": [
+  "pinyin",
+  "lie4.mp3"
+ ],
+ "lu4": [
+  "pinyin",
+  "lu4.mp3"
+ ],
+ "miao2": [
+  "pinyin",
+  "miao2.mp3"
+ ],
+ "ni1": [
+  "pinyin",
+  "ni1.mp3"
+ ],
+ "ning2": [
+  "pinyin",
+  "ning2.mp3"
+ ],
+ "nong4": [
+  "pinyin",
+  "nong4.mp3"
+ ],
+ "pa4": [
+  "pinyin",
+  "pa4.mp3"
+ ],
+ "pai4": [
+  "pinyin",
+  "pai4.mp3"
+ ],
+ "pan4": [
+  "pinyin",
+  "pan4.mp3"
+ ],
+ "pei4": [
+  "pinyin",
+  "pei4.mp3"
+ ],
+ "pin1": [
+  "pinyin",
+  "pin1.mp3"
+ ],
+ "qiao2": [
+  "pinyin",
+  "qiao2.mp3"
+ ],
+ "qiong2": [
+  "pinyin",
+  "qiong2.mp3"
+ ],
+ "qu1": [
+  "pinyin",
+  "qu1.mp3"
+ ],
+ "qu3": [
+  "pinyin",
+  "qu3.mp3"
+ ],
+ "quan2": [
+  "pinyin",
+  "quan2.mp3"
+ ],
+ "quan3": [
+  "pinyin",
+  "quan3.mp3"
+ ],
+ "que4": [
+  "pinyin",
+  "que4.mp3"
+ ],
+ "rong2": [
+  "pinyin",
+  "rong2.mp3"
+ ],
+ "ruan3": [
+  "pinyin",
+  "ruan3.mp3"
+ ],
+ "sheng3": [
+  "pinyin",
+  "sheng3.mp3"
+ ],
+ "sheng4": [
+  "pinyin",
+  "sheng4.mp3"
+ ],
+ "shi3": [
+  "pinyin",
+  "shi3.mp3"
+ ],
+ "shu2": [
+  "pinyin",
+  "shu2.mp3"
+ ],
+ "shu3": [
+  "pinyin",
+  "shu3.mp3"
+ ],
+ "tai1": [
+  "pinyin",
+  "tai1.mp3"
+ ],
+ "tian2": [
+  "pinyin",
+  "tian2.mp3"
+ ],
+ "tu3": [
+  "pinyin",
+  "tu3.mp3"
+ ],
+ "tuan2": [
+  "pinyin",
+  "tuan2.mp3"
+ ],
+ "wang3": [
+  "pinyin",
+  "wang3.mp3"
+ ],
+ "wei1": [
+  "pinyin",
+  "wei1.mp3"
+ ],
+ "xiang2": [
+  "chen",
+  "cmn-xiang2.mp3"
+ ],
+ "xiang4": [
+  "pinyin",
+  "xiang4.mp3"
+ ],
+ "xie1": [
+  "pinyin",
+  "xie1.mp3"
+ ],
+ "xiong1": [
+  "pinyin",
+  "xiong1.mp3"
+ ],
+ "xu1": [
+  "pinyin",
+  "xu1.mp3"
+ ],
+ "xu3": [
+  "pinyin",
+  "xu3.mp3"
+ ],
+ "xuan3": [
+  "pinyin",
+  "xuan3.mp3"
+ ],
+ "yan4": [
+  "pinyin",
+  "yan4.mp3"
+ ],
+ "yin3": [
+  "pinyin",
+  "yin3.mp3"
+ ],
+ "yong4": [
+  "pinyin",
+  "yong4.mp3"
+ ],
+ "yu4": [
+  "pinyin",
+  "yu4.mp3"
+ ],
+ "zang1": [
+  "pinyin",
+  "zang1.mp3"
+ ],
+ "ze2": [
+  "pinyin",
+  "ze2.mp3"
+ ],
+ "zheng1": [
+  "pinyin",
+  "zheng1.mp3"
+ ],
+ "zhi2": [
+  "pinyin",
+  "zhi2.mp3"
+ ],
+ "zhong3": [
+  "pinyin",
+  "zhong3.mp3"
+ ],
+ "zhuang4": [
+  "pinyin",
+  "zhuang4.mp3"
+ ],
+ "zhui4": [
+  "pinyin",
+  "zhui4.mp3"
+ ],
+ "zui3": [
+  "pinyin",
+  "zui3.mp3"
  ]
 }

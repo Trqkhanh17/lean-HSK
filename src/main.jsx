@@ -307,7 +307,7 @@ function Listen({ w, text }) {
             : "Chưa có bản thu nguyên câu"
       }
       className={text ? "listen" : "icon listen"}
-      onClick={() => play(w.zh, w.pins?.[0], w.type)}
+      onClick={() => play(w.zh, w.pins, w.type)}
     >
       <Volume2 />
       {text}
@@ -798,7 +798,7 @@ function Practice() {
       (learn || listen) &&
       (book.voice !== "local" || recordingFor(w.zh, w.pins[0]))
     )
-      play(w.zh, w.pins[0], w.type);
+      play(w.zh, w.pins, w.type);
     return silence;
   }, []);
   function next(ok) {
@@ -1073,7 +1073,9 @@ function Preferences() {
         <p>
           Chế độ tự động ưu tiên bản thu cho chữ và từ, Xiaoxiao cho câu. Khi
           thiếu âm, ứng dụng gửi nội dung tới Baidu, sau đó thử Youdao nếu cần.
-          Chọn “Chỉ bản thu sẵn” để tắt dịch vụ trực tuyến.
+          Nếu vẫn lỗi, ứng dụng thử giọng tiếng Trung của máy rồi đọc từng chữ.
+          Chọn “Chỉ bản thu sẵn” để tắt dịch vụ trực tuyến. Khi nghe từng chữ,
+          thanh điệu có thể khác lúc đọc liền câu.
         </p>
         <p>
           Có bản thu cho {recorded} / {rows.length} thẻ.{" "}

@@ -20,6 +20,52 @@ export function xiaoxiaoVoice() {
     ?.getVoices?.()
     .find((v) => /^zh[-_]CN/i.test(v.lang) && /xiaoxiao|晓晓/i.test(v.name));
 }
+const fileUrl = (id) =>
+  "./audio/" + id + ".mp3" + (id === "ba5" ? "?v=tan" : "");
+const digits = "零一二三四五六七八九";
+function readNumber(n) {
+  if (n.length >= 4 || n.startsWith("0"))
+    return [...n]
+      .map((x) => (n.length >= 7 && x === "1" ? "幺" : digits[x]))
+      .join("");
+  if (n.length === 3)
+    return (
+      digits[n[0]] +
+      "百" +
+      (n.endsWith("00")
+        ? ""
+        : n[1] === "0"
+          ? "零" + digits[n[2]]
+          : readNumber(n.slice(1)))
+    );
+  if (n.length === 2)
+    return (
+      (n[0] === "1" ? "" : digits[n[0]]) +
+      "十" +
+      (n[1] === "0" ? "" : digits[n[1]])
+    );
+  return digits[n];
+}
+export function syllablesFor(text, readings = []) {
+  let index = 0;
+  const seq = [];
+  for (const part of text.match(/[一-鿿]|[0-9]+|=/g) || []) {
+    if (part === "=" || /[0-9]/.test(part)) {
+      for (const c of part === "=" ? "等于" : readNumber(part))
+        seq.push(recordingFor(c));
+      continue;
+    }
+    const before = seq.at(-1);
+    const hint =
+      part === "觉" && ["shui4", "lan3"].includes(before)
+        ? "jiao4"
+        : part === "行" && ["yin2", "er4"].includes(before)
+          ? "hang2"
+          : undefined;
+    seq.push(recordingFor(part, readings[index++] || hint));
+  }
+  return seq;
+}
 let token = 0,
   audio,
   timer;
@@ -42,12 +88,11 @@ export function speak(text, pin, { rate, voice }, report, type) {
   if (!word) return;
   if (word === "你") pin = "ni3";
   const sentence = isSentence(text, type);
-  const local = recordingFor(text, pin);
+  const readings = Array.isArray(pin) ? pin : [pin];
+  const local = recordingFor(text, readings[0]);
   const sources = {
     "Xiaoxiao MP3": clips[text] ? "./audio/xiaoxiao/" + clips[text] : null,
-    "Bản thu sẵn": local
-      ? "./audio/" + local + ".mp3" + (local === "ba5" ? "?v=tan" : "")
-      : null,
+    "Bản thu sẵn": local ? fileUrl(local) : null,
     Baidu:
       "https://fanyi.baidu.com/gettts?lan=zh&text=" + e + "&spd=5&source=web",
     Youdao: "https://dict.youdao.com/dictvoice?audio=" + e + "&le=zh",
@@ -72,6 +117,11 @@ export function speak(text, pin, { rate, voice }, report, type) {
       "Youdao",
     );
   }
+  if (voice === "auto" && sentence && local) list.push("Bản thu sẵn");
+  if (voice === "browser" && local) list.push("Bản thu sẵn");
+  if (voice !== "local" && voice !== "browser") list.push("Trình duyệt");
+  const sequence = syllablesFor(text, readings);
+  if (sequence.length > 1 && sequence.every(Boolean)) list.push("Từng chữ");
   function next() {
     if (ticket !== token) return;
     clearTimeout(timer);
@@ -111,7 +161,23 @@ export function speak(text, pin, { rate, voice }, report, type) {
     };
     report("Đang tải · " + name);
     timer = setTimeout(fail, 4200);
-    if (sources[name]) {
+    if (name === "Từng chữ") {
+      const a = (audio = new Audio());
+      let index = 0;
+      a.onerror = fail;
+      a.onplaying = start;
+      const advance = () => {
+        if (ticket !== token || !current) return;
+        if (index === sequence.length) return end();
+        clearTimeout(timer);
+        timer = setTimeout(fail, 4200);
+        a.src = fileUrl(sequence[index++]);
+        a.defaultPlaybackRate = a.playbackRate = rate;
+        a.play().catch(fail);
+      };
+      a.onended = advance;
+      advance();
+    } else if (sources[name]) {
       const a = (audio = new Audio());
       a.onplaying = start;
       a.onended = end;
@@ -129,8 +195,15 @@ export function speak(text, pin, { rate, voice }, report, type) {
         const selected =
           name === "Xiaoxiao Neural"
             ? exact
-            : exact ||
-              synth.getVoices().find((v) => /^zh[-_]CN|^cmn/i.test(v.lang));
+            : (voice === "browser" && exact) ||
+              synth
+                .getVoices()
+                .find(
+                  (v) =>
+                    /^(zh[-_]CN|cmn)/i.test(v.lang) &&
+                    (voice === "browser" ||
+                      (v !== exact && !/google/i.test(v.name))),
+                );
         if (!selected) {
           if (!synth.getVoices().length && Date.now() - began < 900)
             return setTimeout(attempt, 100);

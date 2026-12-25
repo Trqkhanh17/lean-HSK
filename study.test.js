@@ -178,3 +178,57 @@ test("Tự động chọn Xiaoxiao cho câu, bản thu cho từ và chuyển ngu
     delete globalThis.SpeechSynthesisUtterance;
   }
 });
+
+test("mọi thẻ có đủ âm dự phòng khi không thể đọc liền dòng", async () => {
+  const { syllablesFor } = await import("./src/sound.js");
+  const files = JSON.parse(readFileSync("public/audio/sources.json"));
+  for (const { zh, pins } of rows) {
+    const sequence = syllablesFor(zh, pins);
+    assert.ok(sequence.length && sequence.every((id) => files[id]), zh);
+  }
+  assert.deepEqual(syllablesFor("看下"), ["kan4", "xia4"]);
+  assert.deepEqual(syllablesFor("坐下"), ["zuo4", "xia4"]);
+  assert.deepEqual(syllablesFor("法国"), ["fa3", "guo2"]);
+  assert.deepEqual(syllablesFor("20度"), ["er4", "shi2", "du4"]);
+  assert.deepEqual(syllablesFor("睡觉"), ["shui4", "jiao4"]);
+});
+
+test("mất cả hai nguồn vẫn nghe hết từng chữ, bấm sang thẻ khác dừng chuỗi cũ", async () => {
+  const { speak, stop } = await import("./src/sound.js");
+  const calls = [];
+  globalThis.window = {};
+  globalThis.Audio = class {
+    play() {
+      calls.push(this.src);
+      this.onplaying();
+      return Promise.resolve();
+    }
+    pause() {}
+    removeAttribute() {}
+    load() {}
+    constructor() {
+      globalThis.currentAudio = this;
+    }
+  };
+  try {
+    const status = [];
+    speak("看下", ["kan4", "xia4"], initial, (s) => status.push(s));
+    currentAudio.onerror();
+    currentAudio.onerror();
+    assert.match(calls.at(-1), /kan4.mp3/);
+    currentAudio.onended();
+    assert.match(calls.at(-1), /xia4.mp3/);
+    currentAudio.onended();
+    assert.equal(status.at(-1), "");
+    speak("坐下", null, { ...initial, voice: "local" }, () => {});
+    const stale = currentAudio.onended;
+    speak("吧", null, initial, () => {});
+    stale();
+    assert.match(calls.at(-1), /ba5.mp3/);
+  } finally {
+    stop();
+    delete globalThis.window;
+    delete globalThis.Audio;
+    delete globalThis.currentAudio;
+  }
+});
