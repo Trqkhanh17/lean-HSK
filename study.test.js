@@ -106,3 +106,70 @@ test("từng chữ có tệp thật, không ghép từ khi thiếu câu", async 
   assert.ok(recordingFor("你叫什么名字？"));
   assert.equal(recordingFor("例句不存在。"), undefined);
 });
+
+test("Tự động chọn Xiaoxiao cho câu, bản thu cho từ và chuyển nguồn khi lỗi", async () => {
+  const { speak, stop, isSentence } = await import("./src/sound.js");
+  const { default: clips } = await import("./src/xiaoxiao.json", {
+    with: { type: "json" },
+  });
+  assert.equal(restore({ ...initial, voice: "baidu" }, rows).voice, "auto");
+  assert.ok(
+    rows
+      .filter((w) => w.type === "Hội thoại")
+      .every((w) => isSentence(w.zh, w.type)),
+  );
+  const calls = [];
+  const voice = { name: "Microsoft Xiaoxiao Online (Natural)", lang: "zh-CN" };
+  globalThis.SpeechSynthesisUtterance = class {
+    constructor(text) {
+      this.text = text;
+    }
+  };
+  globalThis.window = {
+    speechSynthesis: {
+      getVoices: () => [voice],
+      cancel() {},
+      speak(a) {
+        calls.push(a);
+      },
+    },
+  };
+  globalThis.Audio = class {
+    play() {
+      calls.push(this);
+      return Promise.resolve();
+    }
+    pause() {}
+    load() {}
+    removeAttribute() {}
+  };
+  try {
+    speak("你好", null, initial, () => {}, "Từ mới");
+    assert.match(calls.at(-1).src, /audio\/w-/);
+    const phrase = "今天学习汉语了吗？！";
+    speak(phrase, null, initial, () => {}, "Hội thoại");
+    assert.equal(calls.at(-1).voice, voice);
+    const old = calls.at(-1);
+    speak("你", "ni3", initial, () => {});
+    old.onerror();
+    assert.match(calls.at(-1).src, /ni3.mp3/);
+    clips[phrase] = "sample.mp3";
+    speak(phrase, null, initial, () => {});
+    assert.match(calls.at(-1).src, /xiaoxiao\/sample.mp3/);
+    calls.at(-1).onerror();
+    assert.equal(calls.at(-1).voice, voice);
+    calls.at(-1).onerror();
+    assert.match(calls.at(-1).src, /baidu/);
+    calls.at(-1).onerror();
+    assert.match(calls.at(-1).src, /youdao/);
+    delete clips[phrase];
+    window.speechSynthesis = undefined;
+    speak(phrase, null, initial, () => {});
+    assert.match(calls.at(-1).src, /baidu/);
+  } finally {
+    stop();
+    delete globalThis.window;
+    delete globalThis.Audio;
+    delete globalThis.SpeechSynthesisUtterance;
+  }
+});

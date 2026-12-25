@@ -6,7 +6,9 @@
     "test": "node --test",
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "audio:plan": "node scripts/xiaoxiao.mjs",
+    "audio:generate": "node --env-file-if-exists=.env.local scripts/xiaoxiao.mjs --generate"
   },
   "repository": {
     "type": "git",

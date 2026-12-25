@@ -27,7 +27,7 @@ export const initial = {
   activity: {},
   size: 5,
   rate: 1,
-  voice: "baidu",
+  voice: "auto",
   round: null,
 };
 export const due = (b, rows, t) =>
@@ -140,8 +140,10 @@ export function restore(data, rows) {
     round: r || null,
     activity: data.activity || {},
     rate: [0.7, 0.85, 1].includes(data.rate) ? data.rate : 1,
-    voice: ["baidu", "youdao", "browser", "local"].includes(data.voice)
+    voice: ["auto", "recorded", "youdao", "browser", "local"].includes(
+      data.voice,
+    )
       ? data.voice
-      : "baidu",
+      : "auto",
   };
 }

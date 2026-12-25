@@ -36,7 +36,7 @@ Bản tĩnh nằm trong dist. Khi thay đổi dữ liệu, giữ nguyên mã th�
 
 ## Kho phát âm có sẵn
 
-834 MP3 dưới public/audio được đóng gói cùng ứng dụng. Mỗi chữ có thể dùng chung một âm với chữ khác cùng cách đọc. Chế độ mặc định ưu tiên bản thu, sau đó thử Baidu, Youdao và nguồn dự phòng. Chế độ **Chỉ bản thu sẵn** không gọi dịch vụ giọng nói, bỏ qua phần trắc nghiệm nghe với thẻ thiếu bản thu nguyên dòng khi tạo lượt mới. Âm của các chữ đứng riêng có thể khác khi ghép thành từ.
+834 MP3 dưới public/audio được đóng gói cùng ứng dụng. Mỗi chữ có thể dùng chung một âm với chữ khác cùng cách đọc. Chế độ tự động ưu tiên bản thu cho chữ và từ. Hội thoại, ví dụ và câu có dấu kết câu ưu tiên MP3 Xiaoxiao, sau đó tìm Xiaoxiao trong trình duyệt. Khi thiếu âm, ứng dụng thử Baidu rồi Youdao. Riêng 你 tránh Youdao vì có tiếng thừa. Chế độ **Chỉ bản thu sẵn** không gọi dịch vụ giọng nói, bỏ qua phần trắc nghiệm nghe với thẻ thiếu bản thu nguyên dòng khi tạo lượt mới. Âm của các chữ đứng riêng có thể khác khi ghép thành từ.
 
 Xem [nguồn và giấy phép](public/audio/CREDITS.txt) và [danh sách từng tệp](public/audio/sources.json). Không cần tải lại khi cài app. Để tái tạo, dùng Python với numpy và soundfile >= 0.13, chạy lệnh dưới đây sau khi chuẩn bị kho đệm trong .local.
 
@@ -47,3 +47,11 @@ Xem [nguồn và giấy phép](public/audio/CREDITS.txt) và [danh sách từng 
 ~~~sh
 python scripts/prepare_audio.py
 ~~~
+
+## Tạo MP3 hội thoại một lần
+
+Chạy `npm run audio:plan` để đếm các câu chưa có MP3 mà không kết nối Azure. Khi chưa tạo MP3, khả năng dùng Xiaoxiao phụ thuộc vào giọng có trên trình duyệt.
+
+Để tạo tệp với [Azure Speech](https://learn.microsoft.com/azure/ai-services/speech-service/rest-text-to-speech), kiểm tra hạn mức, chi phí và quyền phân phối của tài khoản trước. Đặt AZURE_SPEECH_KEY và AZURE_SPEECH_REGION trong .env.local ngoài Git, mỗi dòng có dạng TÊN=giá_trị. Không dùng tiền tố VITE_ cho khóa.
+
+Chạy npm run audio:generate để gửi các câu trong src/course.json đến Azure với giọng zh-CN-XiaoxiaoNeural. Lệnh này có thể phát sinh phí. Nếu bị gián đoạn, chạy lại để bỏ qua các tệp đã lưu. Sau khi hoàn thành, kiểm tra public/audio/xiaoxiao và src/xiaoxiao.json rồi chạy npm run build. Máy người học không cần khóa.

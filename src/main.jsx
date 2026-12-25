@@ -47,7 +47,7 @@ import {
   norm,
   restore,
 } from "./study";
-import { speak, stop, recordingFor } from "./sound";
+import { speak, stop, recordingFor, isSentence, xiaoxiaoVoice } from "./sound";
 import Landscape from "./Landscape";
 
 const { rows, notes, images, sounds } = data;
@@ -132,7 +132,7 @@ function App() {
       window.removeEventListener("hashchange", route);
     };
   }, []);
-  const play = (t, p) => speak(t, p, book, report);
+  const play = (t, p, type) => speak(t, p, book, report, type);
   function silence() {
     stop();
     report("");
@@ -295,17 +295,19 @@ function Star({ w }) {
   );
 }
 function Listen({ w, text }) {
-  const { play } = useApp();
+  const { play, book } = useApp();
   return (
     <button
       aria-label="Nghe phát âm"
       title={
-        recordingFor(w.zh, w.pins?.[0])
-          ? "Có bản thu sẵn"
-          : "Chưa có bản thu nguyên câu"
+        book.voice === "auto" && isSentence(w.zh, w.type)
+          ? "Xiaoxiao → Baidu → Youdao"
+          : recordingFor(w.zh, w.pins?.[0])
+            ? "Có bản thu sẵn"
+            : "Chưa có bản thu nguyên câu"
       }
       className={text ? "listen" : "icon listen"}
-      onClick={() => play(w.zh, w.pins?.[0])}
+      onClick={() => play(w.zh, w.pins?.[0], w.type)}
     >
       <Volume2 />
       {text}
@@ -796,7 +798,7 @@ function Practice() {
       (learn || listen) &&
       (book.voice !== "local" || recordingFor(w.zh, w.pins[0]))
     )
-      play(w.zh, w.pins[0]);
+      play(w.zh, w.pins[0], w.type);
     return silence;
   }, []);
   function next(ok) {
@@ -970,6 +972,14 @@ function Summary() {
   );
 }
 function Preferences() {
+  const [hasVoice, updateVoice] = useState(() => !!xiaoxiaoVoice());
+  useEffect(() => {
+    const synth = window.speechSynthesis;
+    const refresh = () => updateVoice(!!xiaoxiaoVoice());
+    synth?.addEventListener("voiceschanged", refresh);
+    refresh();
+    return () => synth?.removeEventListener("voiceschanged", refresh);
+  }, []);
   const { book, set, play, silence } = useApp(),
     [msg, say] = useState("");
   function save() {
@@ -1020,7 +1030,8 @@ function Preferences() {
           voice: [
             "Nguồn phát âm",
             [
-              ["baidu", "Bản thu → Baidu → Youdao"],
+              ["auto", "Tự động · Bản thu và Xiaoxiao"],
+              ["recorded", "Bản thu → Baidu → Youdao"],
               ["youdao", "Bản thu → Youdao → Baidu"],
               ["local", "Chỉ bản thu sẵn"],
               ["browser", "Giọng trình duyệt"],
@@ -1060,10 +1071,15 @@ function Preferences() {
           <Volume2 /> Nghe thử 你叫什么名字？
         </button>
         <p>
-          Có bản thu cho {recorded} / {rows.length} thẻ khi nghe cả dòng. Bấm
-          từng chữ Hán để nghe riêng. Khi thiếu bản thu, chế độ mặc định gửi nội
-          dung cần đọc tới dịch vụ phát âm trực tuyến. Chọn “Chỉ bản thu sẵn” để
-          tắt dự phòng.
+          Chế độ tự động ưu tiên bản thu cho chữ và từ, Xiaoxiao cho câu. Khi
+          thiếu âm, ứng dụng gửi nội dung tới Baidu, sau đó thử Youdao nếu cần.
+          Chọn “Chỉ bản thu sẵn” để tắt dịch vụ trực tuyến.
+        </p>
+        <p>
+          Có bản thu cho {recorded} / {rows.length} thẻ.{" "}
+          {hasVoice
+            ? "Trình duyệt có giọng Xiaoxiao."
+            : "Trình duyệt chưa có Xiaoxiao. Câu thiếu MP3 Xiaoxiao sẽ dùng Baidu → Youdao."}
         </p>
         <details>
           <summary>Nguồn bản thu và giấy phép</summary>
