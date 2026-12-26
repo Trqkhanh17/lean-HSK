@@ -1,4 +1,4 @@
-Hanzi — Mandarin pronunciation recordings
+Nét Nhớ — Mandarin pronunciation recordings
 
 Each MP3 is licensed separately as indicated by its entry in sources.json.
 The first value is the source code below. The second identifies the original

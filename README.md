@@ -1,4 +1,4 @@
-# Hanzi · HSK 1
+# Nét Nhớ · HSK 1
 
 Ứng dụng React và Vite dành cho người Việt học tiếng Trung. Có 12 bài chính, từ vựng của 19 ảnh và chuyên đề tiền tệ. Trang Hôm nay ưu tiên thẻ đến hạn, sau đó mới thêm từ. Mỗi lượt gồm nhận mặt chữ, nghe chọn chữ và tự nhớ nghĩa.
 

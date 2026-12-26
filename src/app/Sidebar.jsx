@@ -18,7 +18,7 @@ export function Sidebar({ page }) {
   return (
     <aside>
       <button className="brand" onClick={() => navigate("home")}>
-        <b>学</b>Hanzi<span>HSK 1</span>
+        <b>学</b>Nét Nhớ<span>HSK 1</span>
       </button>
       <nav>
         {navigation.map(([id, t, Icon]) => (

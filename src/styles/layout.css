@@ -10,11 +10,13 @@ aside {
   z-index: 5;
 }
 .brand {
-  font-size: 25px;
+  white-space: nowrap;
+  gap: 7px;
+  font-size: 23px;
   font-weight: 850;
   letter-spacing: -1px;
   justify-content: flex-start;
-  margin-left: 10px;
+  margin-left: 2px;
   margin-bottom: 45px;
 }
 .brand b {
