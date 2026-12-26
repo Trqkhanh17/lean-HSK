@@ -32,7 +32,11 @@ Giữ nguyên mã thẻ và khóa lưu hanzi-study-v1 khi đổi giao diện đ�
 
 ## Dữ liệu
 
-- 1.296 thẻ, trong đó có 130 từ chính. Mỗi lượt mặc định 5 thẻ. Ôn sau 1, 3, 7, 14, 30 và 60 ngày. Thẻ quên được hỏi lại cuối lượt và vào ngày tiếp theo.
+Thư viện có 1.249 thẻ theo bài, 491 thẻ theo ảnh và 57 thẻ tiền tệ. Một từ có thể xuất hiện ở nhiều nguồn. Lộ trình gộp thẻ theo chữ Hán, giữ riêng các tab ví dụ và hội thoại. Gõ tv19 vào ô tìm kiếm để xem thẻ của ảnh 19.
+
+Mục Luyện âm có cả chữ Hán gợi ý cho pinyin và hình minh họa. Mục Tách từ tách thành phần trong cụm để dễ ôn. Tên cá nhân trên ảnh 14 và 16 được thay bằng ví dụ trong bản công khai. Các số điện thoại thật trên ảnh 18 không phải thẻ từ vựng.
+
+- 1.797 thẻ, trong đó có 130 từ chính. Mỗi lượt mặc định 5 thẻ. Ôn sau 1, 3, 7, 14, 30 và 60 ngày. Thẻ quên được hỏi lại cuối lượt và vào ngày tiếp theo.
 - Tệp src/data/course.json dùng tên ví dụ thay cho tên cá nhân trong ảnh. Thư mục .local không đưa lên Git. Máy có bản gốc có thể nhập lại bằng lệnh bên dưới với tệp HTML tương thích và các tài liệu cùng thư mục. Lệnh chỉ gắn tài liệu cục bộ, giữ nguyên thẻ đã đối chiếu. Mục Ảnh giữ pinyin có trong ảnh. Thẻ luyện thêm được tách riêng. Kiểm tra nội dung riêng tư trước khi commit nếu thay đổi nguồn.
 - Máy phát triển có tài liệu gốc hiển thị mục đối chiếu trong từng bài. Chỉ chạy máy chủ phát triển trên loopback, không đưa máy chủ này ra mạng. Bản build tĩnh không phục vụ tài liệu gốc.
 - Giọng đọc mặc định ưu tiên Baidu, tiếp đến Youdao. Nếu hai nguồn đều lỗi, ứng dụng thử giọng tiếng Trung trên máy, sau đó phát các âm tiết có sẵn theo thứ tự. Riêng 你 dùng bản thu ni3, sau đó thử Baidu nếu cần. Các dịch vụ trực tuyến nhận nội dung khi phát âm. Dự phòng có [kho Pinyin](https://github.com/davinfifield/mp3-chinese-pinyin-sound) và giọng trình duyệt. Khả năng phát phụ thuộc mạng và nhà cung cấp.
@@ -53,7 +57,7 @@ Bản tĩnh nằm trong dist. Khi thay đổi dữ liệu, giữ nguyên mã th�
 
 ## Kho phát âm có sẵn
 
-923 MP3 dưới public/audio được đóng gói cùng ứng dụng. Mỗi chữ có thể dùng chung một âm với chữ khác cùng cách đọc. Chế độ tự động ưu tiên bản thu cho chữ và từ. Hội thoại, ví dụ và câu có dấu kết câu ưu tiên MP3 Xiaoxiao, sau đó tìm Xiaoxiao trong trình duyệt. Khi thiếu âm, ứng dụng thử Baidu rồi Youdao. Riêng 你 tránh Youdao vì có tiếng thừa. Chế độ **Chỉ bản thu sẵn** không gọi dịch vụ giọng nói, bỏ qua phần trắc nghiệm nghe với thẻ thiếu bản thu nguyên dòng khi tạo lượt mới. Âm của các chữ đứng riêng có thể khác khi ghép thành từ.
+1.035 MP3 dưới public/audio được đóng gói cùng ứng dụng. Mỗi chữ có thể dùng chung một âm với chữ khác cùng cách đọc. Chế độ tự động ưu tiên bản thu cho chữ và từ. Hội thoại, ví dụ và câu có dấu kết câu ưu tiên MP3 Xiaoxiao, sau đó tìm Xiaoxiao trong trình duyệt. Khi thiếu âm, ứng dụng thử Baidu rồi Youdao. Riêng 你 tránh Youdao vì có tiếng thừa. Chế độ **Chỉ bản thu sẵn** không gọi dịch vụ giọng nói, bỏ qua phần trắc nghiệm nghe với thẻ thiếu bản thu nguyên dòng khi tạo lượt mới. Âm của các chữ đứng riêng có thể khác khi ghép thành từ.
 
 Xem [nguồn và giấy phép](public/audio/CREDITS.txt) và [danh sách từng tệp](public/audio/sources.json). Không cần tải lại khi cài app. Để tái tạo, dùng Python với numpy và soundfile >= 0.13, chạy lệnh dưới đây sau khi chuẩn bị kho đệm trong .local.
 

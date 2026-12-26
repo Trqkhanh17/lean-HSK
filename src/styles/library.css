@@ -87,3 +87,23 @@
   background: var(--green);
   color: white;
 }
+
+.tabs small {
+  margin-left: 5px;
+  font-variant-numeric: tabular-nums;
+  color: inherit;
+}
+.source-picker {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 650;
+}
+.source-picker select {
+  background: white;
+  color: var(--ink);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px;
+  font: inherit;
+}

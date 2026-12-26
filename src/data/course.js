@@ -5,7 +5,7 @@ import data from "./course.json" with { type: "json" };
 export const { notes, images, sounds } = data;
 export const rows = [...data.rows];
 export let originals;
-if (import.meta.env.DEV) {
+if (import.meta.env?.DEV) {
   try {
     const res = await fetch("/originals/list");
     if (res.ok) {
@@ -36,6 +36,9 @@ export const course = unique([
   ...coreCards,
   ...rows.filter((card) => card.type === "Ảnh"),
   ...rows.filter((card) => card.type === "Mở rộng"),
+  ...rows.filter((card) =>
+    ["Bổ sung", "Tách từ", "Luyện âm", "Ví dụ ẩn danh"].includes(card.type),
+  ),
 ]);
 export const cardsForUnit = (n) =>
   rows

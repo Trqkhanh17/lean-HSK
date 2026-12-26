@@ -34,7 +34,7 @@ export function Sidebar({ page }) {
         ))}
       </nav>
       <div className="sideFoot">
-        <small>HSK 1 · Cơ bản</small>
+        <small>HSK 1 · Từ mới chính</small>
         <strong>
           {coreCards.filter((card) => book.cards[key(card)]).length} /{" "}
           {coreCards.length} từ

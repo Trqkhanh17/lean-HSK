@@ -14,8 +14,8 @@ const { rows } = JSON.parse(readFileSync("src/data/course.json"));
 const core = rows.filter((w) => w.type === "Từ mới");
 test("đủ bộ thẻ và mã giữ nguyên thứ tự", () => {
   assert.equal(core.length, 130);
-  assert.equal(rows.filter((w) => w.unit === 118).length, 38);
-  assert.equal(rows.length, 1296);
+  assert.equal(rows.filter((w) => w.unit === 118).length, 54);
+  assert.equal(rows.length, 1797);
   rows.forEach((r, i) =>
     assert.ok(r.id === i && r.zh && (r.py || r.type === "Ảnh") && r.vi),
   );
@@ -69,4 +69,34 @@ test("giữ cách ghi của laoshi trên thẻ học", () => {
       (w) => w.type === "Hội thoại" && w.zh === "桌子上有一个电脑和一本书。",
     ),
   );
+});
+
+test("đủ thẻ gốc của từng ảnh và toàn bộ thẻ bổ sung trong lộ trình", async () => {
+  const { course, cardsForUnit, photoUnits } =
+    await import("../src/data/course.js");
+  const originalCounts = [
+    6, 24, 5, 3, 26, 9, 9, 9, 30, 14, 12, 16, 16, 28, 42, 21, 24, 12, 33,
+  ];
+  assert.deepEqual(
+    photoUnits.map(
+      (n) =>
+        cardsForUnit(n).filter((w) => ["Ảnh", "Ví dụ ẩn danh"].includes(w.type))
+          .length,
+    ),
+    originalCounts,
+  );
+  const keys = new Set(course.map(key));
+  assert.equal(keys.size, course.length);
+  for (const w of rows.filter((w) => !["Hội thoại", "Ví dụ"].includes(w.type)))
+    assert.ok(keys.has(key(w)), w.zh);
+  for (const [n, words] of [
+    [1, "烤鸭 火锅 毛笔 耳机"],
+    [2, "打开书 请大声读 再读一遍 一起读 有问题吗？"],
+    [7, "一月 二月 三月 四月 五月 六月 七月 八月 九月 十月 十一月 十二月"],
+    [112, "天天锻炼有精神 锻炼 精神"],
+    [118, "因为 让 维他命 因为让我很有维他命"],
+  ]) {
+    const terms = new Set(cardsForUnit(n).map((w) => w.zh));
+    for (const term of words.split(" ")) assert.ok(terms.has(term), term);
+  }
 });

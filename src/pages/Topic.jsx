@@ -13,10 +13,18 @@ import { Tabs } from "../components/Tabs.jsx";
 import { Cards } from "../components/Cards.jsx";
 
 export function Topic() {
-  const { unit: n, navigate, book } = useApp();
+  const { unit: n, navigate } = useApp();
   const list = cardsForUnit(n);
   const types = Array.from(new Set(list.map((card) => card.type)));
-  const [type, choose] = useState(types[0]);
+  const all = "Tất cả";
+  const options = types.length > 1 ? [all, ...types] : types;
+  const [type, choose] = useState(n >= 100 ? options[0] : types[0]);
+  const counts = Object.fromEntries(
+    options.map((t) => [
+      t,
+      t === all ? list.length : list.filter((card) => card.type === t).length,
+    ]),
+  );
   const info = notes[n];
 
   return (
@@ -46,8 +54,9 @@ export function Topic() {
       )}
       {n >= 100 && (
         <div className="tip">
-          Chữ Hán và pinyin theo ảnh của laoshi. Nghĩa tiếng Việt dùng để tham
-          khảo. {n === 102 && <p>LAO3 SHI1 · CHI4 SHI4</p>}
+          Mục “Ảnh” giữ cách ghi của laoshi. “Tách từ” giúp luyện riêng các từ
+          trong cụm.
+          {n === 102 && <p>Chỉ có pinyin trên ảnh · LAO3 SHI1 · CHI4 SHI4</p>}
         </div>
       )}
       {originals && (
@@ -83,10 +92,18 @@ export function Topic() {
           )}
         </details>
       )}
-      <Tabs options={types} value={type} change={choose} />
+      <Tabs options={options} value={type} counts={counts} change={choose} />
+      {type === "Luyện âm" && (
+        <p>
+          Phần luyện đọc có cả mục chỉ ghi pinyin hoặc minh họa bằng hình. Chữ
+          Hán và nghĩa thêm cho các mục đó là gợi ý để luyện tập.
+          {n === 4 &&
+            " Slide 28 có zhīshī, shìshì và slide 33 có yǐngxíng. Các âm này chỉ có pinyin nên được giữ nguyên tại đây."}
+        </p>
+      )}
       <Cards
         key={type}
-        items={list.filter((card) => card.type === type)}
+        items={type === all ? list : list.filter((card) => card.type === type)}
         name={unitTitle(n)}
       />
     </>

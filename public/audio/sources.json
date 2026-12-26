@@ -3690,5 +3690,453 @@
  "zui3": [
   "pinyin",
   "zui3.mp3"
+ ],
+ "ao3": [
+  "pinyin",
+  "ao3.mp3"
+ ],
+ "cai3": [
+  "pinyin",
+  "cai3.mp3"
+ ],
+ "chai1": [
+  "pinyin",
+  "chai1.mp3"
+ ],
+ "chao1": [
+  "pinyin",
+  "chao1.mp3"
+ ],
+ "fan1": [
+  "pinyin",
+  "fan1.mp3"
+ ],
+ "guo1": [
+  "pinyin",
+  "guo1.mp3"
+ ],
+ "jie1": [
+  "pinyin",
+  "jie1.mp3"
+ ],
+ "liao3": [
+  "pinyin",
+  "liao3.mp3"
+ ],
+ "lou2": [
+  "pinyin",
+  "lou2.mp3"
+ ],
+ "nan4": [
+  "pinyin",
+  "nan4.mp3"
+ ],
+ "wa1": [
+  "pinyin",
+  "wa1.mp3"
+ ],
+ "xian3": [
+  "pinyin",
+  "xian3.mp3"
+ ],
+ "xue3": [
+  "pinyin",
+  "xue3.mp3"
+ ],
+ "yang3": [
+  "pinyin",
+  "yang3.mp3"
+ ],
+ "ying2": [
+  "pinyin",
+  "ying2.mp3"
+ ],
+ "card-1415": [
+  "tan",
+  "yi2ding4_一定.flac"
+ ],
+ "card-1734": [
+  "tan",
+  "yi2yang4_一样.flac"
+ ],
+ "card-1357": [
+  "tan",
+  "yi4qi3_一起.flac"
+ ],
+ "card-1751": [
+  "tan",
+  "xia4qu4_下去.flac"
+ ],
+ "card-1538": [
+  "tan",
+  "xia4mian5_下面.flac"
+ ],
+ "card-1582": [
+  "tan",
+  "dong1xi5_东西.flac"
+ ],
+ "card-1397": [
+  "tan",
+  "zhong1wen2_中文.flac"
+ ],
+ "card-1556": [
+  "tan",
+  "shu1bao1_书包.flac"
+ ],
+ "card-1324": [
+  "tan",
+  "liao2jie3_了解.flac"
+ ],
+ "card-1741": [
+  "tan",
+  "you1xiu4_优秀.flac"
+ ],
+ "card-1487": [
+  "tan",
+  "guan1yu2_关于.flac"
+ ],
+ "card-1486": [
+  "tan",
+  "guan1xin1_关心.flac"
+ ],
+ "card-1374": [
+  "tan",
+  "xing4qu4_兴趣.flac"
+ ],
+ "card-1406": [
+  "tan",
+  "chu1chai1_出差.flac"
+ ],
+ "card-1479": [
+  "tan",
+  "gang1cai2_刚才.flac"
+ ],
+ "card-1752": [
+  "tan",
+  "ban4gong1shi4_办公室.flac"
+ ],
+ "card-1581": [
+  "tan",
+  "wu3fan4_午饭.flac"
+ ],
+ "card-1427": [
+  "tan",
+  "wei1xian3_危险.flac"
+ ],
+ "card-1742": [
+  "tan",
+  "li4hai5_厉害.flac"
+ ],
+ "card-1424": [
+  "tan",
+  "yuan2yin1_原因.flac"
+ ],
+ "card-1325": [
+  "tan",
+  "you2hao3_友好.flac"
+ ],
+ "card-1422": [
+  "tan",
+  "you3yi4_友谊.flac"
+ ],
+ "card-1452": [
+  "tan",
+  "fan2gan3_反感.flac"
+ ],
+ "card-1320": [
+  "tan",
+  "kou2yu3_口语.flac"
+ ],
+ "card-1317": [
+  "tan",
+  "ke2yi3_可以.flac"
+ ],
+ "card-1409": [
+  "tan",
+  "shang1chang3_商场.flac"
+ ],
+ "card-1760": [
+  "tan",
+  "hui2da2_回答.flac"
+ ],
+ "card-1496": [
+  "tan",
+  "di4fang5_地方.flac"
+ ],
+ "card-1299": [
+  "tan",
+  "sheng1diao4_声调.flac"
+ ],
+ "card-1354": [
+  "tan",
+  "da4sheng1_大声.flac"
+ ],
+ "card-1393": [
+  "tan",
+  "xing4ming2_姓名.flac"
+ ],
+ "card-1514": [
+  "tan",
+  "han2jia4_寒假.flac"
+ ],
+ "card-1319": [
+  "tan",
+  "xiao3jie5_小姐.flac"
+ ],
+ "card-1670": [
+  "cong",
+  "xiao3hai2_小孩.flac"
+ ],
+ "card-1684": [
+  "tan",
+  "pi4gu5_屁股.flac"
+ ],
+ "card-1402": [
+  "tan",
+  "chang2shi2_常识.flac"
+ ],
+ "card-1518": [
+  "tan",
+  "nian2qing1_年轻.flac"
+ ],
+ "card-1488": [
+  "tan",
+  "kai1shi3_开始.flac"
+ ],
+ "card-1431": [
+  "tan",
+  "wang2wang3_往往.flac"
+ ],
+ "card-1586": [
+  "tan",
+  "zen3me5yang4_怎么样.flac"
+ ],
+ "card-1408": [
+  "tan",
+  "shou3shu4_手术.flac"
+ ],
+ "card-1377": [
+  "tan",
+  "da2sao3_打扫.flac"
+ ],
+ "card-1758": [
+  "tan",
+  "ji4shu4_技术.flac"
+ ],
+ "card-1382": [
+  "tan",
+  "cao1chang3_操场.flac"
+ ],
+ "card-1453": [
+  "tan",
+  "fang1an4_方案.flac"
+ ],
+ "card-1494": [
+  "tan",
+  "ri4qi1_日期.flac"
+ ],
+ "card-1381": [
+  "cong",
+  "zao3shang5_早上.flac"
+ ],
+ "card-1683": [
+  "cong",
+  "zao3can1_早餐.flac"
+ ],
+ "card-1515": [
+  "tan",
+  "ming2nian2_明年.flac"
+ ],
+ "card-1485": [
+  "tan",
+  "ji1hui4_机会.flac"
+ ],
+ "card-1370": [
+  "tan",
+  "ji1qi4_机器.flac"
+ ],
+ "card-1509": [
+  "tan",
+  "lou2fang2_楼房.flac"
+ ],
+ "card-1483": [
+  "tan",
+  "huan1ying2_欢迎.flac"
+ ],
+ "card-1314": [
+  "tan",
+  "mao2bi3_毛笔.flac"
+ ],
+ "card-1322": [
+  "tan",
+  "fa2yu3_法语.flac"
+ ],
+ "card-1740": [
+  "tan",
+  "liu2li4_流利.flac"
+ ],
+ "card-1521": [
+  "tan",
+  "you2xi4_游戏.flac"
+ ],
+ "card-1744": [
+  "tan",
+  "man3yi4_满意.flac"
+ ],
+ "card-1405": [
+  "tan",
+  "re4nao5_热闹.flac"
+ ],
+ "card-1404": [
+  "tan",
+  "ran2shao1_燃烧.flac"
+ ],
+ "card-1517": [
+  "cong",
+  "niu2rou4_牛肉.flac"
+ ],
+ "card-1511": [
+  "tan",
+  "huan2jing4_环境.flac"
+ ],
+ "card-1399": [
+  "tan",
+  "sheng1ri5_生日.flac"
+ ],
+ "card-1369": [
+  "tan",
+  "ji1ji2_积极.flac"
+ ],
+ "card-1759": [
+  "tan",
+  "cheng2xu4_程序.flac"
+ ],
+ "card-1476": [
+  "tan",
+  "jing1cai3_精彩.flac"
+ ],
+ "card-1727": [
+  "tan",
+  "jing1shen2_精神.flac"
+ ],
+ "card-1484": [
+  "tan",
+  "jing1li3_经理.flac"
+ ],
+ "card-1375": [
+  "tan",
+  "ji4xu4_继续.flac"
+ ],
+ "card-1749": [
+  "tan",
+  "du4zi5_肚子.flac"
+ ],
+ "card-1718": [
+  "tan",
+  "ge1bo5_胳膊.flac"
+ ],
+ "card-1736": [
+  "tan",
+  "pi2qi5_脾气.flac"
+ ],
+ "card-1677": [
+  "tan",
+  "ying1yu3_英语.flac"
+ ],
+ "card-1426": [
+  "tan",
+  "ying1xiong2_英雄.flac"
+ ],
+ "card-1510": [
+  "tan",
+  "ping2guo3_苹果.flac"
+ ],
+ "card-1693": [
+  "tan",
+  "li4zhi1_荔枝.flac"
+ ],
+ "card-1434": [
+  "tan",
+  "ying2yang3_营养.flac"
+ ],
+ "card-1692": [
+  "tan",
+  "pu2tao5_葡萄.flac"
+ ],
+ "card-1694": [
+  "tan",
+  "xi1gua1_西瓜.flac"
+ ],
+ "card-1763": [
+  "tan",
+  "yu3qi4_语气.flac"
+ ],
+ "card-1321": [
+  "tan",
+  "yu2fa3_语法.flac"
+ ],
+ "card-1430": [
+  "tan",
+  "yu3yan2_语言.flac"
+ ],
+ "card-1701": [
+  "tan",
+  "qi3lai2_起来.flac"
+ ],
+ "card-1318": [
+  "tan",
+  "fu2dao3_辅导.flac"
+ ],
+ "card-1731": [
+  "tan",
+  "guo4lai2_过来.flac"
+ ],
+ "card-1529": [
+  "tan",
+  "zhe4ge5_这个.flac"
+ ],
+ "card-1530": [
+  "tan",
+  "na4ge5_那个.flac"
+ ],
+ "card-1563": [
+  "tan",
+  "li3mian4_里面.flac"
+ ],
+ "card-1726": [
+  "tan",
+  "duan4lian4_锻炼.flac"
+ ],
+ "card-1358": [
+  "tan",
+  "wen4ti2_问题.flac"
+ ],
+ "card-1429": [
+  "tan",
+  "yin1tian1_阴天.flac"
+ ],
+ "card-1425": [
+  "tan",
+  "qing1wa1_青蛙.flac"
+ ],
+ "card-1743": [
+  "tan",
+  "fei1chang2_非常.flac"
+ ],
+ "card-1423": [
+  "tan",
+  "yin1yue4_音乐.flac"
+ ],
+ "card-1447": [
+  "tan",
+  "ji1e4_饥饿.flac"
+ ],
+ "card-1489": [
+  "tan",
+  "gao1xing4_高兴.flac"
+ ],
+ "card-1328": [
+  "tan",
+  "hei1ban3_黑板.flac"
  ]
 }

@@ -9,7 +9,7 @@ import { Han, Listen } from "./Pronunciation.jsx";
 
 export function Cards({ items, name }) {
   const { startSession, book, today } = useApp();
-  const [limit, more] = useState(50);
+  const [limit, more] = useState(60);
   const [py, setPy] = useState(true);
   const [vi, setVi] = useState(true);
   const rank = (card) => {
@@ -36,7 +36,9 @@ export function Cards({ items, name }) {
           <input type="checkbox" checked={vi} onChange={() => setVi(!vi)} />{" "}
           Nghĩa
         </label>
-        <small>{items.length} mục</small>
+        <small>
+          {Math.min(limit, items.length)} / {items.length} mục
+        </small>
       </div>
       <div className="cards">
         {items.slice(0, limit).map((card) => (
@@ -61,7 +63,7 @@ export function Cards({ items, name }) {
       </div>
       {limit < items.length && (
         <button className="ghost" onClick={() => more(limit + 30)}>
-          Xem thêm
+          Xem thêm · còn {items.length - limit} mục
         </button>
       )}
     </>

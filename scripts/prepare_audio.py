@@ -98,11 +98,15 @@ for pin in sorted(need):
             continue
         if pin!="me5":
             raise ValueError(pin)
-for index, text in enumerate(sorted(targets)):
+# Existing URLs are stable. Assign new files by the first card using the word.
+legacy = {clean(w["zh"]) for w in data["rows"][:1296]}
+names = {text: "w-"+str(i) for i, text in enumerate(sorted(legacy))}
+for row in data["rows"][1296:]:
+    names.setdefault(clean(row["zh"]), "card-"+str(row["id"]))
+for text, name in names.items():
     if len(text)<2 or not words.get(text):
         continue
     py, path = words[text][0]
-    name = "w-"+str(index)
     take(name,(py,path))
     clips[text]=name
 

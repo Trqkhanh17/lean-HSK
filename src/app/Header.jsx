@@ -10,7 +10,7 @@ export function Header({ query, search }) {
         <input
           value={query}
           type="search"
-          placeholder="Tìm chữ Hán, pinyin hoặc nghĩa…"
+          placeholder="Tìm chữ, nghĩa, pinyin, tv19…"
           onChange={(e) => {
             search(e.target.value);
             navigate(e.target.value ? "search" : "home");

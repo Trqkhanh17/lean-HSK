@@ -1,7 +1,6 @@
 import { useApp } from "../app/context.js";
 import {
   notes,
-  coreCards,
   cardsForUnit,
   units,
   unitLabel,
@@ -13,9 +12,7 @@ import { Meter } from "./Meter.jsx";
 
 export function Lesson({ n }) {
   const { navigate, book } = useApp();
-  const list = notes[n]
-    ? coreCards.filter((card) => card.unit === n)
-    : cardsForUnit(n).filter((card) => card.type !== "Bổ sung");
+  const list = cardsForUnit(n);
   const count = list.filter((card) => book.cards[key(card)]).length;
   return (
     <button className="lesson" onClick={() => navigate("topic", n)}>
@@ -42,12 +39,21 @@ export function Lesson({ n }) {
         )}
       </b>
       <div>
-        <small>{unitLabel(n)}</small>
+        <small>
+          {unitLabel(n)}
+          {notes[n]
+            ? " · " +
+              list.filter((c) => c.type === "Từ mới").length +
+              " từ chính"
+            : n
+              ? " · tv" + (n - 99) + ".jpg"
+              : ""}
+        </small>
         <strong>{unitTitle(n)}</strong>
       </div>
       <div className="measure">
         <small>
-          {count}/{list.length} {notes[n] ? "từ" : "thẻ"}
+          {count}/{list.length} thẻ
         </small>
         <Meter list={list} />
       </div>

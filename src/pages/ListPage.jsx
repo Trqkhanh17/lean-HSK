@@ -7,15 +7,24 @@ import { Han } from "../components/Pronunciation.jsx";
 export function ListPage({ page, query }) {
   const { reviews, saved, book, today } = useApp();
   const review = page === "review";
+  const photo = /^(?:tv|ảnh)\s*(\d+)(?:\.jpg)?$/i.exec(query.trim());
   const list = review
     ? reviews
     : page === "saved"
       ? saved
-      : rows.filter((card) =>
-          [card.zh, card.py, card.vi].some((t) =>
-            norm(t).includes(norm(query)),
-          ),
-        );
+      : photo
+        ? rows.filter(
+            (card) => card.unit === 99 + Number(photo[1]) && card.unit >= 100,
+          )
+        : rows.filter((card) =>
+            [card.zh, card.py, card.vi].some(
+              (t) =>
+                norm(t).includes(norm(query)) ||
+                norm(t)
+                  .replace(/[（）]/g, "")
+                  .includes(norm(query)),
+            ),
+          );
   const future = Object.values(book.cards)
     .filter((x) => x.next > today)
     .sort((a, b) => a.next - b.next);
