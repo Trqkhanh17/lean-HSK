@@ -12,7 +12,7 @@ aside {
 .brand {
   white-space: nowrap;
   gap: 7px;
-  font-size: 23px;
+  font-size: 21px;
   font-weight: 850;
   letter-spacing: -1px;
   justify-content: flex-start;
@@ -28,14 +28,6 @@ aside {
     serif;
   width: 41px;
   text-align: center;
-}
-.brand span {
-  font-size: 11px;
-  letter-spacing: 0;
-  background: #f1eee2;
-  color: #88652f;
-  border-radius: 6px;
-  padding: 3px 6px;
 }
 nav {
   display: grid;

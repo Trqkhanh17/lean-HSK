@@ -28,7 +28,7 @@ export function Preferences() {
     a.href = URL.createObjectURL(
       new Blob([JSON.stringify(book)], { type: "application/json" }),
     );
-    a.download = "net-nho-tien-do.json";
+    a.download = "on-luyen-hsk-tien-do.json";
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 3000);
   }
