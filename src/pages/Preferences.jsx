@@ -140,11 +140,7 @@ export function Preferences() {
           </a>
         </details>
         <h2>Tiến độ cá nhân</h2>
-        <p>
-          Dữ liệu lưu trên trình duyệt hiện tại. Để chuyển từ HTML, mở tệp cũ
-          trên trình duyệt đã học, chọn “Xuất tiến độ sang React” rồi nhập tệp
-          JSON tại đây.
-        </p>
+        <p>Tiến độ chỉ được lưu trên trình duyệt này.</p>
         <div className="actions">
           <button className="ghost" onClick={save}>
             <Download />
