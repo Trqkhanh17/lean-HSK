@@ -4,7 +4,7 @@ Each MP3 is licensed separately as indicated by its entry in sources.json.
 The first value is the source code below. The second identifies the original
 filename. Only the linked recordings, not the application, use those terms.
 Processing: selected for the lesson, converted to mono MP3, shortened silence
-and adjusted level. The syllable me5 was excerpted from 什么 (Yue Tan).
+and adjusted level. The syllables me5 and hu5 were excerpted from 什么 and 称呼 (Yue Tan).
 Original authors retain their copyrights. No endorsement is implied.
 
 pinyin — Davin Fifield, mp3-chinese-pinyin-sound, public domain (Unlicense)

@@ -15,7 +15,7 @@ const core = rows.filter((w) => w.type === "Từ mới");
 test("đủ bộ thẻ và mã giữ nguyên thứ tự", () => {
   assert.equal(core.length, 130);
   assert.equal(rows.filter((w) => w.unit === 118).length, 54);
-  assert.equal(rows.length, 1797);
+  assert.equal(rows.length, 1821);
   rows.forEach((r, i) =>
     assert.ok(r.id === i && r.zh && (r.py || r.type === "Ảnh") && r.vi),
   );
@@ -75,7 +75,7 @@ test("đủ thẻ gốc của từng ảnh và toàn bộ thẻ bổ sung trong 
   const { course, cardsForUnit, photoUnits } =
     await import("../src/data/course.js");
   const originalCounts = [
-    6, 24, 5, 3, 26, 9, 9, 9, 30, 14, 12, 16, 16, 28, 42, 21, 24, 12, 33,
+    6, 24, 5, 3, 26, 9, 9, 9, 30, 14, 12, 16, 16, 28, 42, 21, 24, 12, 33, 16,
   ];
   assert.deepEqual(
     photoUnits.map(

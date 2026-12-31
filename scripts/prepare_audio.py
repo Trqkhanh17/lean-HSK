@@ -82,7 +82,19 @@ chars = set(re.findall("[一-鿿]", "".join(targets)))
 need = extra_pins | {pins[c] for c in chars if c in pins} | {p for w in data["rows"] for p in w["pins"] if p}
 need.update(["jiao4","hang2","chang2","zhao2","huan2","yao1","de2","yue4","wei4","wei2"])
 for pin in sorted(need):
-    if pin == "biao1":
+    if pin == "hu5":
+        # The unstressed 呼 in 称呼, excerpted from Yue Tan's recording.
+        path = "audio/shtooka_caen_tan/cheng1hu5_称呼.flac"
+        a, sr = sf.read(io.BytesIO(pack.read(path)), dtype="float32")
+        if a.ndim == 2:
+            a = a.mean(axis=1)
+        voiced = np.flatnonzero(abs(a) > np.max(abs(a)) * .012)
+        a = a[max(0, voiced[-1] - int(sr * .29)):min(len(a), voiced[-1] + int(sr * .12))].copy()
+        a[:int(sr * .015)] *= np.linspace(0, 1, int(sr * .015))
+        a *= min(.82 / np.max(abs(a)), .12 / (np.mean(a**2)**.5))
+        sf.write(out / "hu5.mp3", a, sr, format="MP3", subtype="MPEG_LAYER_III")
+        licenses[pin] = ["tan", "cheng1hu5_称呼.flac (final syllable only)"]
+    elif pin == "biao1":
         take(pin, (pin, "audio/shtooka_caen_tan/biao1_标.flac"))
     elif pin == "ba5":
         # Audio-CMN's cmn-ba5.mp3 contains unrelated French conversation.

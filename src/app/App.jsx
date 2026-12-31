@@ -19,9 +19,9 @@ import { ListPage } from "../pages/ListPage.jsx";
 export function App() {
   const { book, setBook, warn } = useProgress();
   const [page, setPage] = useState(
-    location.hash === "#tv19" ? "topic" : "home",
+    /^#tv\d+$/.test(location.hash) ? "topic" : "home",
   );
-  const [unit, setUnit] = useState(118);
+  const [unit, setUnit] = useState(() => /^#tv\d+$/.test(location.hash) ? 99 + Number(location.hash.slice(3)) : 119);
   const [query, search] = useState("");
   const [audio, report] = useState("");
   const [today, setDay] = useState(day);
@@ -29,7 +29,8 @@ export function App() {
 
   useEffect(() => {
     function route() {
-      if (location.hash === "#tv19") navigate("topic", 118);
+      const match = /^#tv(\d+)$/.exec(location.hash);
+      if (match && Number(match[1]) >= 1 && Number(match[1]) <= 20) navigate("topic", 99 + Number(match[1]));
     }
     window.addEventListener("hashchange", route);
     let id = setInterval(() => setDay(day()), 30000);
